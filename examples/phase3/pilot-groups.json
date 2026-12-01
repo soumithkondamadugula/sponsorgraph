@@ -1,0 +1,42 @@
+{
+  "groups": [
+    [
+      {
+        "organization": "atdc",
+        "criterion": "geographic_relevance"
+      },
+      {
+        "organization": "blank",
+        "criterion": "sponsorship_capacity"
+      }
+    ],
+    [
+      {
+        "organization": "atdc",
+        "criterion": "sponsorship_history"
+      },
+      {
+        "organization": "ceismc",
+        "criterion": "sponsorship_history"
+      },
+      {
+        "organization": "comcast",
+        "criterion": "sponsorship_capacity"
+      }
+    ],
+    [
+      {
+        "organization": "delta-cu",
+        "criterion": "sponsorship_capacity"
+      },
+      {
+        "organization": "cox",
+        "criterion": "sponsorship_capacity"
+      },
+      {
+        "organization": "delta",
+        "criterion": "sponsorship_capacity"
+      }
+    ]
+  ]
+}

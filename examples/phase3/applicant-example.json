@@ -1,0 +1,8 @@
+{
+  "label": "Illustrative applicant scenario",
+  "assumptions": "For inspection only, suppose a qualifying Atlanta nonprofit is the direct applicant, timing requirements are satisfied, Delta Community's event route is confirmed eligible and Georgia Power’s evaluated cash route is assumed ineligible.",
+  "eligibility": {
+    "delta-cu": "eligible",
+    "georgia-power": "ineligible"
+  }
+}
