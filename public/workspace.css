@@ -131,7 +131,8 @@ td.nowrap {white-space:nowrap}
 .citations p {margin-top:2px; color:var(--muted)}
 .citations small {color:var(--subtle)}
 .prospect-grid {grid-template-columns:minmax(0,1.65fr) minmax(292px,1fr)}
-.prospect-table {min-width:780px}
+.prospect-table {min-width:686px}
+.prospect-table :is(th,td) {padding-left:7px; padding-right:7px}
 .prospect-scroll {max-height:660px}
 .prospect-scroll thead,.rank-scroll thead {position:sticky; top:0; z-index:1}
 .scenario-form {display:grid; grid-template-columns:110px 1fr 135px auto; gap:10px; align-items:end}
@@ -143,6 +144,7 @@ td.nowrap {white-space:nowrap}
 .rank-scroll {max-height:560px}
 .rank-table {min-width:440px}
 .rank-label {font-size:11px; color:var(--muted); margin-top:3px}
+.rank-label .status {margin-left:4px}
 .graph-layout {grid-template-columns:minmax(0,1.9fr) minmax(255px,1fr)}
 .graph-stage {position:relative; background:#f8faf6; height:480px; border-bottom:1px solid var(--border); touch-action:none; cursor:grab}
 .graph-stage.dragging {cursor:grabbing}
@@ -177,8 +179,8 @@ td.nowrap {white-space:nowrap}
   .prospect-grid,.graph-layout {grid-template-columns:1fr}
 }
 @media(max-width:850px) {
-  .shell {grid-template-columns:1fr}
-  .sidebar {height:auto; position:static; padding:11px 15px 7px; border-right:0; border-bottom:1px solid var(--border); gap:8px}
+  .shell {grid-template-columns:minmax(0,1fr)}
+  .sidebar {min-width:0; height:auto; position:static; padding:11px 15px 7px; border-right:0; border-bottom:1px solid var(--border); gap:8px}
   .identity {padding:0}
   .identity img {width:30px;height:30px}
   .identity small,.workspace-switch,.sidebar-foot {display:none}

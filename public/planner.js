@@ -65,10 +65,10 @@ export function renderPlan(data, result, strategy) {
   const plan = result.strategies[strategy] ?? result.strategies.auto;
   const elig = result.eligibility_summary;
   const zeroEligible = data.eligibility[result.mode].eligible ?? 0;
-  const options = Object.entries(strategies).filter(([key]) => key !== 'auto' && result.strategies[key]);
+  const options = Object.entries(strategies).filter(([key]) => (key !== 'auto' || plan.strategy === 'exact') && result.strategies[key]);
   const comparison = options.map(([key, name]) => {
     const row = result.strategies[key];
-    return `<tr data-strategy="${key}" data-selected="${plan.strategy === key}"><td>${name}</td><td class="right mono">${row.used_minutes}</td><td class="right mono">${int(row.coverage_points)}</td></tr>`;
+    return `<tr data-strategy="${key}" data-selected="${plan.strategy === result.strategies[key].strategy}"><td>${name}</td><td class="right mono">${row.used_minutes}</td><td class="right mono">${int(row.coverage_points)}</td></tr>`;
   }).join('');
   return `<div class="stats" aria-label="Plan summary">
       ${metric('Fit time planned', `${plan.used_minutes} / ${plan.budget_minutes}`, `${plan.unused_minutes} min remaining`, 'emphasis')}

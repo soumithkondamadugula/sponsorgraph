@@ -130,8 +130,13 @@ export function uncertaintyOutput(data, response, group) {
   const focus = response.presets.find(row=>row.id===Number(group));
   const orgs = Object.fromEntries(data.prospects.map(row=>[row.id,row.name]));
   const names = ids => ids.map(key=>html(orgs[key])).join(', ');
-  const rowPlot = (row, nominal, scenario) => `${interval(row.rank[0],nominal,row.rank[1],total,scenario,1)}
-    <div class="rank-label mono">${row.rank[0]}–${row.rank[1]} · nominal ${nominal}</div>`;
+  const rowPlot = (record, id, scenario) => {
+    const row = record.bounds[id], nominal = record.nominal_ranks[id];
+    const membership = record.guaranteed.includes(id) ? 'guaranteed' : record.possible.includes(id) ? 'possible' : 'neutral';
+    return `${interval(row.rank[0],nominal,row.rank[1],total,scenario,1)}
+      <div class="rank-label numeric">${row.rank[0]}–${row.rank[1]} · nominal ${nominal}
+      ${status(membership, membership === 'neutral' ? 'Outside top k' : label(membership))}</div>`;
+  };
   return `
     <div class="stats" aria-label="Top-k statistics">
       ${metric('Possible · baseline',base.possible.length,`Top ${base.top_k}, ties included`,'emphasis')}
@@ -144,8 +149,8 @@ export function uncertaintyOutput(data, response, group) {
       <div class="table-scroll rank-scroll" tabindex="0" role="region" aria-label="Scrollable rank intervals"><table class="rank-table" aria-label="Attainable rank intervals">
        <thead><tr><th>Organization</th><th>Baseline</th>${scene?'<th>Hypothetical</th>':''}</tr></thead><tbody>
        ${data.prospects.map(row=>`<tr><td class="table-name">${html(row.name)}</td>
-        <td>${rowPlot(base.bounds[row.id],base.nominal_ranks[row.id],false)}</td>
-        ${scene?`<td>${rowPlot(scene.bounds[row.id],scene.nominal_ranks[row.id],true)}</td>`:''}</tr>`).join('')}
+        <td>${rowPlot(base,row.id,false)}</td>
+        ${scene?`<td>${rowPlot(scene,row.id,true)}</td>`:''}</tr>`).join('')}
        </tbody></table></div></section>
       <div class="stack">
        <section class="panel">${head('Scenario evidence',scene?'Selected utilities fixed for comparison only':'Select a joint scenario to fix multiple utilities.',scene?status('hypothetical','Hypothetical'):'')}
