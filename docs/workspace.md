@@ -42,6 +42,10 @@ npm run test:browser
 
 Use `WORKSPACE_URL` to point browser tests at a deployment. Use `PYTHON` to select the interpreter with the engine installed. Capturing screenshots also requires Pillow in the screenshot interpreter. With the local server running, use `npm run screenshots`. The desktop and mobile entry views are captured at 2× pixel density and saved as lossless WebP. Set `SCREENSHOT_PYTHON` to choose the Pillow interpreter.
 
+## Verified results
+
+GitHub Actions passed the original 120 Python tests on Python 3.10, 3.12, and 3.13. The browser job passed six Playwright tests each in Chromium, Firefox, and WebKit, including the mobile layout and automated Axe checks. Production smoke checks inspected the public snapshot, recomputed a non-default in-kind budget, and loaded a joint uncertainty scenario. [GitHub Actions run](https://github.com/soumithkondamadugula/sponsorgraph/actions/runs/46565241906)
+
 ## Interpretation and limitations
 
 - The workspace analyzes one fixed snapshot and a fixed task catalog with hypothetical costs. Each budget accepts 0–600 minutes. In-kind and cash use the same fit utilities with distinct eligibility gates.
