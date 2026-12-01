@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sponsorgraph"
+version = "0.1.0"
+description = "Evidence-grounded sponsorship prioritization under incomplete information"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "networkx>=3.3,<4",
+    "pydantic>=2.10,<3",
+    "ranklab-decision @ git+https://github.com/soumithkondamadugula/ranklab.git@30959d2d23bcce056f023a7edaeda4b0fc5a6d13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+sponsorgraph = "sponsorgraph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
