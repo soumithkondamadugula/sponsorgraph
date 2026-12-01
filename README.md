@@ -2,6 +2,14 @@
 
 SponsorGraph helps small teams decide which sponsorship prospects to research first. It ranks a curated shortlist against a campaign policy, cites the evidence behind each assessment, and shows where missing information or different priorities could change the order.
 
+## Interactive workspace
+
+[Open the live SponsorGraph workspace](https://sponsorgraph-workspace.vercel.app/) to explore the InnovateATL evidence, compare rank bounds, and plan fit and eligibility research.
+
+[Desktop screenshot](docs/workspace-desktop.webp) · [Mobile screenshot](docs/workspace-mobile.webp) · [Architecture and testing](docs/workspace.md)
+
+[![SponsorGraph research planner on desktop](docs/workspace-desktop.webp)](https://sponsorgraph-workspace.vercel.app/)
+
 ## Install
 
 Python 3.10+ and Git are required. The install fetches a pinned revision of [RankLab](https://github.com/soumithkondamadugula/ranklab).
