@@ -27,3 +27,5 @@ jobs:
       - run: sponsorgraph snapshot examples/innovateatl-phase2.json > /tmp/innovateatl-snapshot.json
       - run: sponsorgraph pilot examples/innovateatl-phase2.json innovateatl --mode in_kind > /tmp/innovateatl-pilot.json
       - run: python examples/evaluate_phase2.py --quick
+      - run: sponsorgraph joint examples/innovateatl-phase2.json innovateatl --ledger --top-k 5 > /tmp/innovateatl-joint.json
+      - run: python examples/evaluate_phase3.py --quick > /tmp/phase3-experiment.json

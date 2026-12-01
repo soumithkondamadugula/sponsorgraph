@@ -1,0 +1,57 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.5"
+  },
+  "scope": "Medians of five timed runs and Python allocator peak sampled in a separate run.",
+  "cases": {
+    "pilot_fit_pool": {
+      "prospects": 22,
+      "tasks": 46,
+      "construct_box_and_rank_bounds": {
+        "median_ms": 0.2002,
+        "python_peak_kib": 27.59
+      },
+      "plan_comparison": {
+        "median_ms": 10.4749,
+        "python_peak_kib": 255.12
+      }
+    },
+    "small": {
+      "prospects": 6,
+      "tasks": 12,
+      "construct_box_and_rank_bounds": {
+        "median_ms": 0.1019,
+        "python_peak_kib": 7.16
+      },
+      "plan_comparison": {
+        "median_ms": 2.9571,
+        "python_peak_kib": 46.46
+      }
+    },
+    "medium": {
+      "prospects": 30,
+      "tasks": 68,
+      "construct_box_and_rank_bounds": {
+        "median_ms": 0.2474,
+        "python_peak_kib": 34.76
+      },
+      "plan_comparison": {
+        "median_ms": 16.6266,
+        "python_peak_kib": 338.06
+      }
+    },
+    "large": {
+      "prospects": 120,
+      "tasks": 270,
+      "construct_box_and_rank_bounds": {
+        "median_ms": 0.8763,
+        "python_peak_kib": 162.97
+      },
+      "plan_comparison": {
+        "median_ms": 132.4504,
+        "python_peak_kib": 1602.37
+      }
+    }
+  }
+}

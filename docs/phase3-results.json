@@ -1,0 +1,5036 @@
+{
+  "experiment_basis": "Hypothetical costs and fully resolved test cells. World means are descriptive stress-test summaries.",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.5"
+  },
+  "known_collective_fixture": {
+    "top_k": 1,
+    "tie_policy": "Competition rank; include all candidates at rank k, using the Phase 1 score tolerance.",
+    "method": "Exact marginal bounds for independent utility intervals at fixed policy weights.",
+    "nominal": [
+      "a"
+    ],
+    "nominal_ranks": {
+      "a": 1,
+      "b": 2
+    },
+    "nominal_scores": {
+      "a": 0.65,
+      "b": 0.4
+    },
+    "possible": [
+      "a",
+      "b"
+    ],
+    "guaranteed": [],
+    "ambiguous": [
+      "a",
+      "b"
+    ],
+    "membership_invariant": false,
+    "max_symmetric_difference_upper_bound": 2,
+    "bounds": {
+      "a": {
+        "score": [
+          0.65,
+          0.65
+        ],
+        "rank": [
+          1,
+          2
+        ]
+      },
+      "b": {
+        "score": [
+          0.4,
+          0.7
+        ],
+        "rank": [
+          1,
+          2
+        ]
+      }
+    },
+    "perturbations": {
+      "groups_tested": 4,
+      "material_groups": 1,
+      "collective_only_groups": 1,
+      "collective_with_all_singletons_silent": 1,
+      "max_symmetric_difference_observed": 2,
+      "groups": [
+        {
+          "targets": [
+            {
+              "organization": "b",
+              "criterion": "geographic_relevance"
+            },
+            {
+              "organization": "b",
+              "criterion": "mission_alignment"
+            },
+            {
+              "organization": "b",
+              "criterion": "sponsorship_history"
+            }
+          ],
+          "affected_membership": [
+            "a",
+            "b"
+          ],
+          "collective_only": [
+            "a",
+            "b"
+          ],
+          "all_singletons_silent": true,
+          "witnesses": {
+            "a": [
+              "high",
+              "high",
+              "high"
+            ],
+            "b": [
+              "high",
+              "high",
+              "high"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "pilot": {
+    "shortlist": {
+      "top_k": 5,
+      "tie_policy": "Competition rank; include all candidates at rank k, using the Phase 1 score tolerance.",
+      "method": "Exact marginal bounds for independent utility intervals at fixed policy weights.",
+      "nominal": [
+        "atdc",
+        "ceismc",
+        "cox",
+        "delta",
+        "delta-cu"
+      ],
+      "nominal_ranks": {
+        "atdc": 5,
+        "bofa": 13,
+        "ceismc": 3,
+        "comcast": 6,
+        "cox": 2,
+        "create-x": 8,
+        "deloitte": 15,
+        "delta": 4,
+        "delta-cu": 1,
+        "engage": 10,
+        "georgia-power": 20,
+        "georgias-own": 7,
+        "google": 19,
+        "home-depot": 21,
+        "mailchimp": 13,
+        "microsoft": 12,
+        "peach-state": 18,
+        "pnc": 22,
+        "redline": 17,
+        "regions": 16,
+        "tag": 11,
+        "tsv": 9
+      },
+      "nominal_scores": {
+        "atdc": 0.7284999999999999,
+        "bofa": 0.6814999999999999,
+        "ceismc": 0.7567999999999998,
+        "comcast": 0.7249,
+        "cox": 0.7957999999999998,
+        "create-x": 0.7087999999999998,
+        "deloitte": 0.6746999999999999,
+        "delta": 0.7444999999999998,
+        "delta-cu": 0.8318999999999996,
+        "engage": 0.704,
+        "georgia-power": 0.6014999999999999,
+        "georgias-own": 0.7098,
+        "google": 0.6149999999999999,
+        "home-depot": 0.5954999999999999,
+        "mailchimp": 0.6814999999999999,
+        "microsoft": 0.6839999999999999,
+        "peach-state": 0.6423999999999999,
+        "pnc": 0.5734999999999999,
+        "redline": 0.6467999999999999,
+        "regions": 0.6719999999999998,
+        "tag": 0.6971999999999999,
+        "tsv": 0.7049999999999998
+      },
+      "possible": [
+        "atdc",
+        "bofa",
+        "ceismc",
+        "comcast",
+        "cox",
+        "create-x",
+        "deloitte",
+        "delta",
+        "delta-cu",
+        "engage",
+        "georgia-power",
+        "georgias-own",
+        "google",
+        "home-depot",
+        "mailchimp",
+        "microsoft",
+        "peach-state",
+        "pnc",
+        "redline",
+        "regions",
+        "tag",
+        "tsv"
+      ],
+      "guaranteed": [],
+      "ambiguous": [
+        "atdc",
+        "bofa",
+        "ceismc",
+        "comcast",
+        "cox",
+        "create-x",
+        "deloitte",
+        "delta",
+        "delta-cu",
+        "engage",
+        "georgia-power",
+        "georgias-own",
+        "google",
+        "home-depot",
+        "mailchimp",
+        "microsoft",
+        "peach-state",
+        "pnc",
+        "redline",
+        "regions",
+        "tag",
+        "tsv"
+      ],
+      "membership_invariant": false,
+      "max_symmetric_difference_upper_bound": 22,
+      "bounds": {
+        "atdc": {
+          "score": [
+            0.46649999999999986,
+            0.9719999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "bofa": {
+          "score": [
+            0.41949999999999993,
+            0.9309999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "ceismc": {
+          "score": [
+            0.49479999999999996,
+            0.9767999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "comcast": {
+          "score": [
+            0.5492999999999999,
+            0.9069999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "cox": {
+          "score": [
+            0.6038,
+            0.9627999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "create-x": {
+          "score": [
+            0.4467999999999999,
+            0.9657999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "deloitte": {
+          "score": [
+            0.4826999999999999,
+            0.8516999999999999
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "delta": {
+          "score": [
+            0.5365,
+            0.9764999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "delta-cu": {
+          "score": [
+            0.6722999999999999,
+            0.9689999999999999
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "engage": {
+          "score": [
+            0.4419999999999999,
+            0.9509999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "georgia-power": {
+          "score": [
+            0.3394999999999999,
+            0.8634999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "georgias-own": {
+          "score": [
+            0.48019999999999985,
+            0.9393999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "google": {
+          "score": [
+            0.33699999999999997,
+            0.9019999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "home-depot": {
+          "score": [
+            0.31749999999999995,
+            0.8774999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "mailchimp": {
+          "score": [
+            0.4034999999999999,
+            0.9684999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "microsoft": {
+          "score": [
+            0.4059999999999999,
+            0.9684999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "peach-state": {
+          "score": [
+            0.38039999999999996,
+            0.9044
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "pnc": {
+          "score": [
+            0.31149999999999994,
+            0.8229999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "redline": {
+          "score": [
+            0.38479999999999986,
+            0.9087999999999998
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "regions": {
+          "score": [
+            0.4099999999999999,
+            0.9214999999999999
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "tag": {
+          "score": [
+            0.4351999999999999,
+            0.9466999999999999
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        },
+        "tsv": {
+          "score": [
+            0.4429999999999999,
+            0.9544999999999999
+          ],
+          "rank": [
+            1,
+            22
+          ]
+        }
+      }
+    },
+    "comparisons": [
+      {
+        "budget": 30,
+        "positive_tasks": 46,
+        "strategies": {
+          "auto": {
+            "coverage_points": 67200,
+            "used_minutes": 24,
+            "tasks": [
+              "atdc-precedents"
+            ],
+            "resolved_targets": 2,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 0.6667,
+              "max": 2
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.8
+          },
+          "density": {
+            "coverage_points": 67200,
+            "used_minutes": 24,
+            "tasks": [
+              "atdc-precedents"
+            ],
+            "resolved_targets": 2,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 0.6667,
+              "max": 2
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.8
+          },
+          "greedy": {
+            "coverage_points": 67200,
+            "used_minutes": 24,
+            "tasks": [
+              "atdc-precedents"
+            ],
+            "resolved_targets": 2,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 0.6667,
+              "max": 2
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.8
+          },
+          "range": {
+            "coverage_points": 67200,
+            "used_minutes": 24,
+            "tasks": [
+              "atdc-precedents"
+            ],
+            "resolved_targets": 2,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 0.6667,
+              "max": 2
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.8
+          },
+          "endpoint": {
+            "coverage_points": 67200,
+            "used_minutes": 24,
+            "tasks": [
+              "atdc-precedents"
+            ],
+            "resolved_targets": 2,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 0.6667,
+              "max": 2
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.8
+          },
+          "random_10_seeds": {
+            "coverage_points": 23688,
+            "used_minutes": 27.3,
+            "resolved_targets": 1.5,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 0.1,
+              "max": 4
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.91
+          }
+        }
+      },
+      {
+        "budget": 60,
+        "positive_tasks": 46,
+        "strategies": {
+          "auto": {
+            "coverage_points": 279384,
+            "used_minutes": 60,
+            "tasks": [
+              "atdc-precedents",
+              "credit-union-programs",
+              "engage-precedents"
+            ],
+            "resolved_targets": 10,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 7,
+              "max": 14
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 1.0
+          },
+          "density": {
+            "coverage_points": 279384,
+            "used_minutes": 60,
+            "tasks": [
+              "atdc-precedents",
+              "credit-union-programs",
+              "engage-precedents"
+            ],
+            "resolved_targets": 10,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 7,
+              "max": 14
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 1.0
+          },
+          "greedy": {
+            "coverage_points": 270984,
+            "used_minutes": 60,
+            "tasks": [
+              "credit-union-programs",
+              "georgia-tech-programs"
+            ],
+            "resolved_targets": 9,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 3.6667,
+              "max": 12
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0.0833,
+              "max": 1
+            },
+            "budget_utilization": 1.0
+          },
+          "range": {
+            "coverage_points": 151200,
+            "used_minutes": 60,
+            "tasks": [
+              "atdc-precedents",
+              "bofa-precedents",
+              "comcast-route"
+            ],
+            "resolved_targets": 5,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 2.3333,
+              "max": 6
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 1.0
+          },
+          "endpoint": {
+            "coverage_points": 218400,
+            "used_minutes": 60,
+            "tasks": [
+              "atdc-precedents",
+              "georgia-tech-programs",
+              "regions-precedents"
+            ],
+            "resolved_targets": 6,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 2.1667,
+              "max": 6
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 1.0
+          },
+          "random_10_seeds": {
+            "coverage_points": 61471.2,
+            "used_minutes": 55.8,
+            "resolved_targets": 3.4,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 0.4667,
+              "max": 8
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.93
+          }
+        }
+      },
+      {
+        "budget": 120,
+        "positive_tasks": 46,
+        "strategies": {
+          "auto": {
+            "coverage_points": 548184,
+            "used_minutes": 114,
+            "tasks": [
+              "atdc-precedents",
+              "create-x-precedents",
+              "credit-union-programs",
+              "engage-precedents",
+              "georgia-power-precedents",
+              "mailchimp-precedents",
+              "regions-precedents"
+            ],
+            "resolved_targets": 18,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 19.8333,
+              "max": 32
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0.6667,
+              "max": 2
+            },
+            "budget_utilization": 0.95
+          },
+          "density": {
+            "coverage_points": 548184,
+            "used_minutes": 114,
+            "tasks": [
+              "atdc-precedents",
+              "create-x-precedents",
+              "credit-union-programs",
+              "engage-precedents",
+              "georgia-power-precedents",
+              "mailchimp-precedents",
+              "regions-precedents"
+            ],
+            "resolved_targets": 18,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 19.8333,
+              "max": 32
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0.6667,
+              "max": 2
+            },
+            "budget_utilization": 0.95
+          },
+          "greedy": {
+            "coverage_points": 539784,
+            "used_minutes": 111,
+            "tasks": [
+              "credit-union-programs",
+              "engage-precedents",
+              "georgia-power-precedents",
+              "georgia-tech-programs",
+              "mailchimp-precedents",
+              "regions-precedents"
+            ],
+            "resolved_targets": 17,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 15.6667,
+              "max": 26
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0.5,
+              "max": 2
+            },
+            "budget_utilization": 0.925
+          },
+          "range": {
+            "coverage_points": 340200,
+            "used_minutes": 116,
+            "tasks": [
+              "atdc-precedents",
+              "bofa-precedents",
+              "ceismc-precedents",
+              "comcast-route",
+              "cox-precedents",
+              "create-x-precedents",
+              "delta-route"
+            ],
+            "resolved_targets": 12,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 8,
+              "max": 16
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0.25,
+              "max": 1
+            },
+            "budget_utilization": 0.9667
+          },
+          "endpoint": {
+            "coverage_points": 388584,
+            "used_minutes": 117,
+            "tasks": [
+              "atdc-precedents",
+              "ceismc-precedents",
+              "credit-union-programs",
+              "georgia-tech-programs",
+              "redline-precedents"
+            ],
+            "resolved_targets": 13,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 10.3333,
+              "max": 22
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0.1667,
+              "max": 1
+            },
+            "budget_utilization": 0.975
+          },
+          "random_10_seeds": {
+            "coverage_points": 170352,
+            "used_minutes": 118.4,
+            "resolved_targets": 8.9,
+            "rank_span_reduction": {
+              "min": 0,
+              "mean": 1.8833,
+              "max": 14
+            },
+            "membership_ambiguity_reduction": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "budget_utilization": 0.9867
+          }
+        }
+      }
+    ]
+  },
+  "pilot_joint_all_prospects": {
+    "top_k": 5,
+    "tie_policy": "Competition rank; include all candidates at rank k, using the Phase 1 score tolerance.",
+    "method": "Exact marginal bounds for independent utility intervals at fixed policy weights.",
+    "nominal": [
+      "atdc",
+      "ceismc",
+      "cox",
+      "delta",
+      "delta-cu"
+    ],
+    "nominal_ranks": {
+      "atdc": 5,
+      "blank": 13,
+      "bofa": 15,
+      "ceismc": 3,
+      "comcast": 6,
+      "cox": 2,
+      "create-x": 8,
+      "deloitte": 18,
+      "delta": 4,
+      "delta-cu": 1,
+      "engage": 10,
+      "georgia-power": 23,
+      "georgias-own": 7,
+      "google": 22,
+      "home-depot": 24,
+      "mailchimp": 15,
+      "microsoft": 14,
+      "peach-state": 21,
+      "pnc": 25,
+      "redline": 20,
+      "regions": 19,
+      "tag": 12,
+      "truist": 17,
+      "tsv": 9,
+      "ups": 11
+    },
+    "nominal_scores": {
+      "atdc": 0.7284999999999999,
+      "blank": 0.6882999999999999,
+      "bofa": 0.6814999999999999,
+      "ceismc": 0.7567999999999998,
+      "comcast": 0.7249,
+      "cox": 0.7957999999999998,
+      "create-x": 0.7087999999999998,
+      "deloitte": 0.6746999999999999,
+      "delta": 0.7444999999999998,
+      "delta-cu": 0.8318999999999996,
+      "engage": 0.704,
+      "georgia-power": 0.6014999999999999,
+      "georgias-own": 0.7098,
+      "google": 0.6149999999999999,
+      "home-depot": 0.5954999999999999,
+      "mailchimp": 0.6814999999999999,
+      "microsoft": 0.6839999999999999,
+      "peach-state": 0.6423999999999999,
+      "pnc": 0.5734999999999999,
+      "redline": 0.6467999999999999,
+      "regions": 0.6719999999999998,
+      "tag": 0.6971999999999999,
+      "truist": 0.6798,
+      "tsv": 0.7049999999999998,
+      "ups": 0.7024999999999999
+    },
+    "possible": [
+      "atdc",
+      "blank",
+      "bofa",
+      "ceismc",
+      "comcast",
+      "cox",
+      "create-x",
+      "deloitte",
+      "delta",
+      "delta-cu",
+      "engage",
+      "georgia-power",
+      "georgias-own",
+      "google",
+      "home-depot",
+      "mailchimp",
+      "microsoft",
+      "peach-state",
+      "pnc",
+      "redline",
+      "regions",
+      "tag",
+      "truist",
+      "tsv",
+      "ups"
+    ],
+    "guaranteed": [],
+    "ambiguous": [
+      "atdc",
+      "blank",
+      "bofa",
+      "ceismc",
+      "comcast",
+      "cox",
+      "create-x",
+      "deloitte",
+      "delta",
+      "delta-cu",
+      "engage",
+      "georgia-power",
+      "georgias-own",
+      "google",
+      "home-depot",
+      "mailchimp",
+      "microsoft",
+      "peach-state",
+      "pnc",
+      "redline",
+      "regions",
+      "tag",
+      "truist",
+      "tsv",
+      "ups"
+    ],
+    "membership_invariant": false,
+    "max_symmetric_difference_upper_bound": 25,
+    "bounds": {
+      "atdc": {
+        "score": [
+          0.46649999999999986,
+          0.9719999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "blank": {
+        "score": [
+          0.4262999999999999,
+          0.9252999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "bofa": {
+        "score": [
+          0.41949999999999993,
+          0.9309999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "ceismc": {
+        "score": [
+          0.49479999999999996,
+          0.9767999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "comcast": {
+        "score": [
+          0.5492999999999999,
+          0.9069999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "cox": {
+        "score": [
+          0.6038,
+          0.9627999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "create-x": {
+        "score": [
+          0.4467999999999999,
+          0.9657999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "deloitte": {
+        "score": [
+          0.4826999999999999,
+          0.8516999999999999
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "delta": {
+        "score": [
+          0.5365,
+          0.9764999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "delta-cu": {
+        "score": [
+          0.6722999999999999,
+          0.9689999999999999
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "engage": {
+        "score": [
+          0.4419999999999999,
+          0.9509999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "georgia-power": {
+        "score": [
+          0.3394999999999999,
+          0.8634999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "georgias-own": {
+        "score": [
+          0.48019999999999985,
+          0.9393999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "google": {
+        "score": [
+          0.33699999999999997,
+          0.9019999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "home-depot": {
+        "score": [
+          0.31749999999999995,
+          0.8774999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "mailchimp": {
+        "score": [
+          0.4034999999999999,
+          0.9684999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "microsoft": {
+        "score": [
+          0.4059999999999999,
+          0.9684999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "peach-state": {
+        "score": [
+          0.38039999999999996,
+          0.9044
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "pnc": {
+        "score": [
+          0.31149999999999994,
+          0.8229999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "redline": {
+        "score": [
+          0.38479999999999986,
+          0.9087999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "regions": {
+        "score": [
+          0.4099999999999999,
+          0.9214999999999999
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "tag": {
+        "score": [
+          0.4351999999999999,
+          0.9466999999999999
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "truist": {
+        "score": [
+          0.4177999999999999,
+          0.9292999999999998
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "tsv": {
+        "score": [
+          0.4429999999999999,
+          0.9544999999999999
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      },
+      "ups": {
+        "score": [
+          0.4944999999999999,
+          0.9244999999999999
+        ],
+        "rank": [
+          1,
+          25
+        ]
+      }
+    },
+    "perturbations": {
+      "groups_tested": 7752,
+      "material_groups": 5952,
+      "collective_only_groups": 682,
+      "collective_with_all_singletons_silent": 30,
+      "max_symmetric_difference_observed": 4,
+      "groups": [
+        {
+          "targets": [
+            {
+              "organization": "atdc",
+              "criterion": "geographic_relevance"
+            },
+            {
+              "organization": "blank",
+              "criterion": "sponsorship_capacity"
+            }
+          ],
+          "affected_membership": [
+            "atdc",
+            "blank",
+            "comcast",
+            "delta"
+          ],
+          "collective_only": [
+            "delta"
+          ],
+          "all_singletons_silent": false,
+          "witnesses": {
+            "delta": [
+              "high",
+              "high"
+            ]
+          }
+        },
+        {
+          "targets": [
+            {
+              "organization": "atdc",
+              "criterion": "geographic_relevance"
+            },
+            {
+              "organization": "blank",
+              "criterion": "sponsorship_history"
+            }
+          ],
+          "affected_membership": [
+            "atdc",
+            "blank",
+            "comcast",
+            "delta"
+          ],
+          "collective_only": [
+            "delta"
+          ],
+          "all_singletons_silent": false,
+          "witnesses": {
+            "delta": [
+              "high",
+              "high"
+            ]
+          }
+        },
+        {
+          "targets": [
+            {
+              "organization": "atdc",
+              "criterion": "geographic_relevance"
+            },
+            {
+              "organization": "bofa",
+              "criterion": "sponsorship_history"
+            }
+          ],
+          "affected_membership": [
+            "atdc",
+            "bofa",
+            "comcast",
+            "delta"
+          ],
+          "collective_only": [
+            "delta"
+          ],
+          "all_singletons_silent": false,
+          "witnesses": {
+            "delta": [
+              "high",
+              "high"
+            ]
+          }
+        },
+        {
+          "targets": [
+            {
+              "organization": "atdc",
+              "criterion": "geographic_relevance"
+            },
+            {
+              "organization": "ceismc",
+              "criterion": "mission_alignment"
+            }
+          ],
+          "affected_membership": [
+            "atdc",
+            "ceismc",
+            "comcast",
+            "georgias-own"
+          ],
+          "collective_only": [
+            "georgias-own"
+          ],
+          "all_singletons_silent": false,
+          "witnesses": {
+            "georgias-own": [
+              "low",
+              "low"
+            ]
+          }
+        },
+        {
+          "targets": [
+            {
+              "organization": "cox",
+              "criterion": "geographic_relevance"
+            },
+            {
+              "organization": "cox",
+              "criterion": "mission_alignment"
+            }
+          ],
+          "affected_membership": [
+            "comcast",
+            "cox"
+          ],
+          "collective_only": [
+            "comcast",
+            "cox"
+          ],
+          "all_singletons_silent": true,
+          "witnesses": {
+            "comcast": [
+              "low",
+              "low"
+            ],
+            "cox": [
+              "low",
+              "low"
+            ]
+          }
+        },
+        {
+          "targets": [
+            {
+              "organization": "atdc",
+              "criterion": "sponsorship_history"
+            },
+            {
+              "organization": "ceismc",
+              "criterion": "sponsorship_history"
+            },
+            {
+              "organization": "comcast",
+              "criterion": "sponsorship_capacity"
+            }
+          ],
+          "affected_membership": [
+            "atdc",
+            "ceismc",
+            "comcast",
+            "create-x",
+            "delta",
+            "georgias-own"
+          ],
+          "collective_only": [
+            "create-x"
+          ],
+          "all_singletons_silent": false,
+          "witnesses": {
+            "create-x": [
+              "low",
+              "low",
+              "low"
+            ]
+          }
+        },
+        {
+          "targets": [
+            {
+              "organization": "cox",
+              "criterion": "sponsorship_capacity"
+            },
+            {
+              "organization": "delta",
+              "criterion": "sponsorship_capacity"
+            },
+            {
+              "organization": "delta-cu",
+              "criterion": "sponsorship_capacity"
+            }
+          ],
+          "affected_membership": [
+            "comcast",
+            "delta"
+          ],
+          "collective_only": [],
+          "all_singletons_silent": false,
+          "witnesses": {}
+        }
+      ],
+      "retained_group_witnesses": 7
+    }
+  },
+  "pilot_eligibility": [
+    "atdc",
+    "create-x",
+    "georgias-own"
+  ],
+  "synthetic": {
+    "small": {
+      "shortlist": {
+        "top_k": 5,
+        "tie_policy": "Competition rank; include all candidates at rank k, using the Phase 1 score tolerance.",
+        "method": "Exact marginal bounds for independent utility intervals at fixed policy weights.",
+        "nominal": [
+          "org-000",
+          "org-001",
+          "org-003",
+          "org-004",
+          "org-005"
+        ],
+        "nominal_ranks": {
+          "org-000": 5,
+          "org-001": 2,
+          "org-002": 6,
+          "org-003": 1,
+          "org-004": 4,
+          "org-005": 3
+        },
+        "nominal_scores": {
+          "org-000": 0.5085,
+          "org-001": 0.5444999999999999,
+          "org-002": 0.5021999999999999,
+          "org-003": 0.5745999999999999,
+          "org-004": 0.5120999999999999,
+          "org-005": 0.5273999999999999
+        },
+        "possible": [
+          "org-000",
+          "org-001",
+          "org-002",
+          "org-003",
+          "org-004",
+          "org-005"
+        ],
+        "guaranteed": [],
+        "ambiguous": [
+          "org-000",
+          "org-001",
+          "org-002",
+          "org-003",
+          "org-004",
+          "org-005"
+        ],
+        "membership_invariant": false,
+        "max_symmetric_difference_upper_bound": 6,
+        "bounds": {
+          "org-000": {
+            "score": [
+              0.3101999999999999,
+              0.7068
+            ],
+            "rank": [
+              1,
+              6
+            ]
+          },
+          "org-001": {
+            "score": [
+              0.3642999999999999,
+              0.7246999999999999
+            ],
+            "rank": [
+              1,
+              6
+            ]
+          },
+          "org-002": {
+            "score": [
+              0.31239999999999996,
+              0.6919999999999998
+            ],
+            "rank": [
+              1,
+              6
+            ]
+          },
+          "org-003": {
+            "score": [
+              0.40599999999999997,
+              0.7431999999999999
+            ],
+            "rank": [
+              1,
+              6
+            ]
+          },
+          "org-004": {
+            "score": [
+              0.3202999999999999,
+              0.7038999999999999
+            ],
+            "rank": [
+              1,
+              6
+            ]
+          },
+          "org-005": {
+            "score": [
+              0.4312999999999999,
+              0.6234999999999998
+            ],
+            "rank": [
+              1,
+              6
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "budget": 30,
+          "positive_tasks": 12,
+          "strategies": {
+            "auto": {
+              "coverage_points": 16700,
+              "used_minutes": 28,
+              "tasks": [
+                "t-002-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 3,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9333
+            },
+            "density": {
+              "coverage_points": 16700,
+              "used_minutes": 28,
+              "tasks": [
+                "t-002-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 3,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9333
+            },
+            "greedy": {
+              "coverage_points": 13150,
+              "used_minutes": 25,
+              "tasks": [
+                "t-000-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 2,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.8333
+            },
+            "range": {
+              "coverage_points": 13000,
+              "used_minutes": 30,
+              "tasks": [
+                "t-003-1",
+                "t-004-1"
+              ],
+              "resolved_targets": 2,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 1.0
+            },
+            "endpoint": {
+              "coverage_points": 13150,
+              "used_minutes": 25,
+              "tasks": [
+                "t-000-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 2,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.8333
+            },
+            "random_10_seeds": {
+              "coverage_points": 10320,
+              "used_minutes": 28.4,
+              "resolved_targets": 2.1,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9467
+            }
+          }
+        },
+        {
+          "budget": 60,
+          "positive_tasks": 12,
+          "strategies": {
+            "auto": {
+              "coverage_points": 27850,
+              "used_minutes": 59,
+              "tasks": [
+                "t-000-0",
+                "t-000-1",
+                "t-002-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 5,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0.1667,
+                "max": 2
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.0833,
+                "max": 1
+              },
+              "budget_utilization": 0.9833
+            },
+            "density": {
+              "coverage_points": 26850,
+              "used_minutes": 53,
+              "tasks": [
+                "t-000-0",
+                "t-002-0",
+                "t-002-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 5,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0.1667,
+                "max": 2
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.0833,
+                "max": 1
+              },
+              "budget_utilization": 0.8833
+            },
+            "greedy": {
+              "coverage_points": 23850,
+              "used_minutes": 53,
+              "tasks": [
+                "t-000-0",
+                "t-003-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0.1667,
+                "max": 2
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.0833,
+                "max": 1
+              },
+              "budget_utilization": 0.8833
+            },
+            "range": {
+              "coverage_points": 23500,
+              "used_minutes": 58,
+              "tasks": [
+                "t-000-1",
+                "t-002-1",
+                "t-003-1",
+                "t-004-1"
+              ],
+              "resolved_targets": 4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9667
+            },
+            "endpoint": {
+              "coverage_points": 24450,
+              "used_minutes": 59,
+              "tasks": [
+                "t-000-0",
+                "t-001-0",
+                "t-001-1",
+                "t-004-1"
+              ],
+              "resolved_targets": 4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0.3333,
+                "max": 2
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.1667,
+                "max": 1
+              },
+              "budget_utilization": 0.9833
+            },
+            "random_10_seeds": {
+              "coverage_points": 17980,
+              "used_minutes": 57.3,
+              "resolved_targets": 3.9,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0.0167,
+                "max": 2
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.0083,
+                "max": 1
+              },
+              "budget_utilization": 0.955
+            }
+          }
+        },
+        {
+          "budget": 120,
+          "positive_tasks": 12,
+          "strategies": {
+            "auto": {
+              "coverage_points": 47050,
+              "used_minutes": 120,
+              "tasks": [
+                "t-000-0",
+                "t-000-1",
+                "t-001-1",
+                "t-002-0",
+                "t-002-1",
+                "t-003-0",
+                "t-003-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 9,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 2.3333,
+                "max": 6
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.75,
+                "max": 2
+              },
+              "budget_utilization": 1.0
+            },
+            "density": {
+              "coverage_points": 47050,
+              "used_minutes": 120,
+              "tasks": [
+                "t-000-0",
+                "t-000-1",
+                "t-001-1",
+                "t-002-0",
+                "t-002-1",
+                "t-003-0",
+                "t-003-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 9,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 2.3333,
+                "max": 6
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.75,
+                "max": 2
+              },
+              "budget_utilization": 1.0
+            },
+            "greedy": {
+              "coverage_points": 45650,
+              "used_minutes": 115,
+              "tasks": [
+                "t-000-0",
+                "t-000-1",
+                "t-001-0",
+                "t-001-1",
+                "t-002-1",
+                "t-003-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 8,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 1.1667,
+                "max": 4
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 2
+              },
+              "budget_utilization": 0.9583
+            },
+            "range": {
+              "coverage_points": 45650,
+              "used_minutes": 115,
+              "tasks": [
+                "t-000-0",
+                "t-000-1",
+                "t-001-0",
+                "t-001-1",
+                "t-002-1",
+                "t-003-1",
+                "t-004-0",
+                "t-004-1"
+              ],
+              "resolved_targets": 8,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 1.1667,
+                "max": 4
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 2
+              },
+              "budget_utilization": 0.9583
+            },
+            "endpoint": {
+              "coverage_points": 46150,
+              "used_minutes": 116,
+              "tasks": [
+                "t-000-0",
+                "t-000-1",
+                "t-001-0",
+                "t-001-1",
+                "t-002-0",
+                "t-002-1",
+                "t-004-0",
+                "t-004-1",
+                "t-005-0"
+              ],
+              "resolved_targets": 9,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 1.3333,
+                "max": 6
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 2
+              },
+              "budget_utilization": 0.9667
+            },
+            "random_10_seeds": {
+              "coverage_points": 38685,
+              "used_minutes": 116.2,
+              "resolved_targets": 8.2,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 1.25,
+                "max": 8
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.4167,
+                "max": 3
+              },
+              "budget_utilization": 0.9683
+            }
+          }
+        }
+      ]
+    },
+    "medium": {
+      "shortlist": {
+        "top_k": 5,
+        "tie_policy": "Competition rank; include all candidates at rank k, using the Phase 1 score tolerance.",
+        "method": "Exact marginal bounds for independent utility intervals at fixed policy weights.",
+        "nominal": [
+          "org-010",
+          "org-015",
+          "org-016",
+          "org-024",
+          "org-026"
+        ],
+        "nominal_ranks": {
+          "org-000": 22,
+          "org-001": 27,
+          "org-002": 18,
+          "org-003": 9,
+          "org-004": 7,
+          "org-005": 29,
+          "org-006": 26,
+          "org-007": 24,
+          "org-008": 23,
+          "org-009": 12,
+          "org-010": 2,
+          "org-011": 11,
+          "org-012": 21,
+          "org-013": 28,
+          "org-014": 17,
+          "org-015": 1,
+          "org-016": 3,
+          "org-017": 13,
+          "org-018": 16,
+          "org-019": 14,
+          "org-020": 19,
+          "org-021": 25,
+          "org-022": 20,
+          "org-023": 6,
+          "org-024": 5,
+          "org-025": 8,
+          "org-026": 4,
+          "org-027": 14,
+          "org-028": 30,
+          "org-029": 10
+        },
+        "nominal_scores": {
+          "org-000": 0.5417999999999998,
+          "org-001": 0.49439999999999995,
+          "org-002": 0.5485999999999999,
+          "org-003": 0.5706999999999999,
+          "org-004": 0.5774999999999999,
+          "org-005": 0.46279999999999993,
+          "org-006": 0.4978999999999999,
+          "org-007": 0.5347999999999999,
+          "org-008": 0.5405,
+          "org-009": 0.5646999999999999,
+          "org-010": 0.6092,
+          "org-011": 0.5656999999999999,
+          "org-012": 0.5442999999999999,
+          "org-013": 0.48619999999999985,
+          "org-014": 0.5514,
+          "org-015": 0.6299999999999999,
+          "org-016": 0.6080999999999999,
+          "org-017": 0.5629999999999998,
+          "org-018": 0.5572999999999999,
+          "org-019": 0.5594,
+          "org-020": 0.5474999999999999,
+          "org-021": 0.5204999999999999,
+          "org-022": 0.5454,
+          "org-023": 0.5868999999999999,
+          "org-024": 0.5919999999999999,
+          "org-025": 0.5718,
+          "org-026": 0.6075999999999999,
+          "org-027": 0.5593999999999999,
+          "org-028": 0.43539999999999995,
+          "org-029": 0.5693999999999999
+        },
+        "possible": [
+          "org-000",
+          "org-001",
+          "org-002",
+          "org-003",
+          "org-004",
+          "org-005",
+          "org-006",
+          "org-007",
+          "org-008",
+          "org-009",
+          "org-010",
+          "org-011",
+          "org-012",
+          "org-013",
+          "org-014",
+          "org-015",
+          "org-016",
+          "org-017",
+          "org-018",
+          "org-019",
+          "org-020",
+          "org-021",
+          "org-022",
+          "org-023",
+          "org-024",
+          "org-025",
+          "org-026",
+          "org-027",
+          "org-028",
+          "org-029"
+        ],
+        "guaranteed": [],
+        "ambiguous": [
+          "org-000",
+          "org-001",
+          "org-002",
+          "org-003",
+          "org-004",
+          "org-005",
+          "org-006",
+          "org-007",
+          "org-008",
+          "org-009",
+          "org-010",
+          "org-011",
+          "org-012",
+          "org-013",
+          "org-014",
+          "org-015",
+          "org-016",
+          "org-017",
+          "org-018",
+          "org-019",
+          "org-020",
+          "org-021",
+          "org-022",
+          "org-023",
+          "org-024",
+          "org-025",
+          "org-026",
+          "org-027",
+          "org-028",
+          "org-029"
+        ],
+        "membership_invariant": false,
+        "max_symmetric_difference_upper_bound": 30,
+        "bounds": {
+          "org-000": {
+            "score": [
+              0.35979999999999995,
+              0.7237999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-001": {
+            "score": [
+              0.3826,
+              0.6061999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-002": {
+            "score": [
+              0.27799999999999997,
+              0.8191999999999997
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-003": {
+            "score": [
+              0.4115999999999999,
+              0.7297999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-004": {
+            "score": [
+              0.41849999999999987,
+              0.7364999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-005": {
+            "score": [
+              0.22299999999999995,
+              0.7025999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-006": {
+            "score": [
+              0.29489999999999994,
+              0.7008999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-007": {
+            "score": [
+              0.3775,
+              0.6920999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-008": {
+            "score": [
+              0.35489999999999994,
+              0.7261
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-009": {
+            "score": [
+              0.36299999999999993,
+              0.7664
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-010": {
+            "score": [
+              0.47169999999999984,
+              0.7466999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-011": {
+            "score": [
+              0.43999999999999995,
+              0.6913999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-012": {
+            "score": [
+              0.3791,
+              0.7094999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-013": {
+            "score": [
+              0.3151999999999999,
+              0.6571999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-014": {
+            "score": [
+              0.4038999999999999,
+              0.6988999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-015": {
+            "score": [
+              0.43799999999999994,
+              0.822
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-016": {
+            "score": [
+              0.4787,
+              0.7374999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-017": {
+            "score": [
+              0.37999999999999995,
+              0.7459999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-018": {
+            "score": [
+              0.36439999999999995,
+              0.7502
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-019": {
+            "score": [
+              0.32139999999999996,
+              0.7948999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-020": {
+            "score": [
+              0.3237999999999999,
+              0.7711999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-021": {
+            "score": [
+              0.33479999999999993,
+              0.7061999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-022": {
+            "score": [
+              0.36499999999999994,
+              0.7257999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-023": {
+            "score": [
+              0.4128999999999998,
+              0.7608999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-024": {
+            "score": [
+              0.3751,
+              0.8089
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-025": {
+            "score": [
+              0.3969,
+              0.7466999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-026": {
+            "score": [
+              0.40969999999999995,
+              0.8054999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-027": {
+            "score": [
+              0.34529999999999994,
+              0.7734999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-028": {
+            "score": [
+              0.32119999999999993,
+              0.5495999999999999
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          },
+          "org-029": {
+            "score": [
+              0.3842999999999999,
+              0.7544999999999998
+            ],
+            "rank": [
+              1,
+              30
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "budget": 30,
+          "positive_tasks": 68,
+          "strategies": {
+            "auto": {
+              "coverage_points": 239540,
+              "used_minutes": 30,
+              "tasks": [
+                "bundle-020",
+                "t-000-0",
+                "t-012-0",
+                "t-016-0"
+              ],
+              "resolved_targets": 5,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 4.3333,
+                "max": 12
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 1.0
+            },
+            "density": {
+              "coverage_points": 239540,
+              "used_minutes": 30,
+              "tasks": [
+                "bundle-020",
+                "t-000-0",
+                "t-012-0",
+                "t-016-0"
+              ],
+              "resolved_targets": 5,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 4.3333,
+                "max": 12
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 1.0
+            },
+            "greedy": {
+              "coverage_points": 174580,
+              "used_minutes": 28,
+              "tasks": [
+                "bundle-024",
+                "t-000-0"
+              ],
+              "resolved_targets": 3,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 4.5,
+                "max": 8
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9333
+            },
+            "range": {
+              "coverage_points": 116580,
+              "used_minutes": 28,
+              "tasks": [
+                "bundle-000",
+                "t-015-1"
+              ],
+              "resolved_targets": 3,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 2.5,
+                "max": 4
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9333
+            },
+            "endpoint": {
+              "coverage_points": 174580,
+              "used_minutes": 28,
+              "tasks": [
+                "bundle-024",
+                "t-000-0"
+              ],
+              "resolved_targets": 3,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 4.5,
+                "max": 8
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9333
+            },
+            "random_10_seeds": {
+              "coverage_points": 73776,
+              "used_minutes": 28.4,
+              "resolved_targets": 2.3,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 0.5667,
+                "max": 6
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9467
+            }
+          }
+        },
+        {
+          "budget": 60,
+          "positive_tasks": 68,
+          "strategies": {
+            "auto": {
+              "coverage_points": 406000,
+              "used_minutes": 58,
+              "tasks": [
+                "bundle-020",
+                "bundle-024",
+                "t-000-0",
+                "t-008-0",
+                "t-012-0",
+                "t-016-0"
+              ],
+              "resolved_targets": 8,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 13,
+                "max": 32
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9667
+            },
+            "density": {
+              "coverage_points": 406000,
+              "used_minutes": 58,
+              "tasks": [
+                "bundle-020",
+                "bundle-024",
+                "t-000-0",
+                "t-008-0",
+                "t-012-0",
+                "t-016-0"
+              ],
+              "resolved_targets": 8,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 13,
+                "max": 32
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9667
+            },
+            "greedy": {
+              "coverage_points": 375550,
+              "used_minutes": 60,
+              "tasks": [
+                "bundle-008",
+                "bundle-020",
+                "bundle-024",
+                "t-000-0"
+              ],
+              "resolved_targets": 7,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 8.6667,
+                "max": 22
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 1.0
+            },
+            "range": {
+              "coverage_points": 218225,
+              "used_minutes": 60,
+              "tasks": [
+                "bundle-000",
+                "t-015-1",
+                "t-019-1",
+                "t-024-0"
+              ],
+              "resolved_targets": 5,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 3.6667,
+                "max": 8
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 1.0
+            },
+            "endpoint": {
+              "coverage_points": 326830,
+              "used_minutes": 59,
+              "tasks": [
+                "bundle-000",
+                "bundle-008",
+                "bundle-024",
+                "t-016-0"
+              ],
+              "resolved_targets": 7,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 11.1667,
+                "max": 20
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9833
+            },
+            "random_10_seeds": {
+              "coverage_points": 149335.5,
+              "used_minutes": 58.6,
+              "resolved_targets": 4.1,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 1.7333,
+                "max": 10
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9767
+            }
+          }
+        },
+        {
+          "budget": 120,
+          "positive_tasks": 68,
+          "strategies": {
+            "auto": {
+              "coverage_points": 724710,
+              "used_minutes": 120,
+              "tasks": [
+                "bundle-012",
+                "bundle-020",
+                "bundle-024",
+                "t-000-0",
+                "t-002-0",
+                "t-003-0",
+                "t-008-0",
+                "t-016-0",
+                "t-019-0",
+                "t-023-0",
+                "t-026-0"
+              ],
+              "resolved_targets": 14,
+              "rank_span_reduction": {
+                "min": 2,
+                "mean": 26.8333,
+                "max": 50
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 3
+              },
+              "budget_utilization": 1.0
+            },
+            "density": {
+              "coverage_points": 724710,
+              "used_minutes": 120,
+              "tasks": [
+                "bundle-012",
+                "bundle-020",
+                "bundle-024",
+                "t-000-0",
+                "t-002-0",
+                "t-003-0",
+                "t-008-0",
+                "t-016-0",
+                "t-019-0",
+                "t-023-0",
+                "t-026-0"
+              ],
+              "resolved_targets": 14,
+              "rank_span_reduction": {
+                "min": 2,
+                "mean": 26.8333,
+                "max": 50
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 3
+              },
+              "budget_utilization": 1.0
+            },
+            "greedy": {
+              "coverage_points": 653660,
+              "used_minutes": 118,
+              "tasks": [
+                "bundle-000",
+                "bundle-004",
+                "bundle-008",
+                "bundle-012",
+                "bundle-020",
+                "bundle-024",
+                "t-002-0",
+                "t-016-0"
+              ],
+              "resolved_targets": 14,
+              "rank_span_reduction": {
+                "min": 2,
+                "mean": 18.5,
+                "max": 38
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.1667,
+                "max": 1
+              },
+              "budget_utilization": 0.9833
+            },
+            "range": {
+              "coverage_points": 567385,
+              "used_minutes": 118,
+              "tasks": [
+                "bundle-000",
+                "bundle-020",
+                "bundle-024",
+                "bundle-028",
+                "t-002-0",
+                "t-015-1",
+                "t-019-1",
+                "t-023-0"
+              ],
+              "resolved_targets": 12,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 18.8333,
+                "max": 30
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.4167,
+                "max": 1
+              },
+              "budget_utilization": 0.9833
+            },
+            "endpoint": {
+              "coverage_points": 609000,
+              "used_minutes": 120,
+              "tasks": [
+                "bundle-000",
+                "bundle-008",
+                "bundle-016",
+                "bundle-020",
+                "bundle-024",
+                "t-003-0",
+                "t-023-0",
+                "t-026-0"
+              ],
+              "resolved_targets": 13,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 24.8333,
+                "max": 48
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.3333,
+                "max": 3
+              },
+              "budget_utilization": 1.0
+            },
+            "random_10_seeds": {
+              "coverage_points": 310822,
+              "used_minutes": 118.3,
+              "resolved_targets": 9.2,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 4.9333,
+                "max": 18
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.05,
+                "max": 1
+              },
+              "budget_utilization": 0.9858
+            }
+          }
+        }
+      ]
+    },
+    "large": {
+      "shortlist": {
+        "top_k": 5,
+        "tie_policy": "Competition rank; include all candidates at rank k, using the Phase 1 score tolerance.",
+        "method": "Exact marginal bounds for independent utility intervals at fixed policy weights.",
+        "nominal": [
+          "org-033",
+          "org-049",
+          "org-065",
+          "org-107",
+          "org-116"
+        ],
+        "nominal_ranks": {
+          "org-000": 90,
+          "org-001": 43,
+          "org-002": 88,
+          "org-003": 80,
+          "org-004": 40,
+          "org-005": 62,
+          "org-006": 72,
+          "org-007": 8,
+          "org-008": 112,
+          "org-009": 106,
+          "org-010": 116,
+          "org-011": 110,
+          "org-012": 92,
+          "org-013": 30,
+          "org-014": 69,
+          "org-015": 84,
+          "org-016": 49,
+          "org-017": 14,
+          "org-018": 20,
+          "org-019": 74,
+          "org-020": 68,
+          "org-021": 48,
+          "org-022": 61,
+          "org-023": 67,
+          "org-024": 105,
+          "org-025": 103,
+          "org-026": 22,
+          "org-027": 45,
+          "org-028": 114,
+          "org-029": 39,
+          "org-030": 81,
+          "org-031": 13,
+          "org-032": 54,
+          "org-033": 2,
+          "org-034": 77,
+          "org-035": 83,
+          "org-036": 94,
+          "org-037": 52,
+          "org-038": 99,
+          "org-039": 86,
+          "org-040": 73,
+          "org-041": 85,
+          "org-042": 14,
+          "org-043": 96,
+          "org-044": 118,
+          "org-045": 33,
+          "org-046": 90,
+          "org-047": 31,
+          "org-048": 63,
+          "org-049": 1,
+          "org-050": 32,
+          "org-051": 97,
+          "org-052": 12,
+          "org-053": 18,
+          "org-054": 55,
+          "org-055": 107,
+          "org-056": 46,
+          "org-057": 104,
+          "org-058": 65,
+          "org-059": 58,
+          "org-060": 35,
+          "org-061": 71,
+          "org-062": 50,
+          "org-063": 119,
+          "org-064": 59,
+          "org-065": 3,
+          "org-066": 57,
+          "org-067": 64,
+          "org-068": 11,
+          "org-069": 10,
+          "org-070": 27,
+          "org-071": 41,
+          "org-072": 100,
+          "org-073": 87,
+          "org-074": 21,
+          "org-075": 75,
+          "org-076": 102,
+          "org-077": 101,
+          "org-078": 9,
+          "org-079": 26,
+          "org-080": 53,
+          "org-081": 44,
+          "org-082": 23,
+          "org-083": 36,
+          "org-084": 47,
+          "org-085": 109,
+          "org-086": 70,
+          "org-087": 38,
+          "org-088": 17,
+          "org-089": 117,
+          "org-090": 115,
+          "org-091": 82,
+          "org-092": 42,
+          "org-093": 78,
+          "org-094": 34,
+          "org-095": 19,
+          "org-096": 111,
+          "org-097": 56,
+          "org-098": 6,
+          "org-099": 120,
+          "org-100": 60,
+          "org-101": 89,
+          "org-102": 95,
+          "org-103": 79,
+          "org-104": 16,
+          "org-105": 98,
+          "org-106": 51,
+          "org-107": 5,
+          "org-108": 7,
+          "org-109": 29,
+          "org-110": 25,
+          "org-111": 28,
+          "org-112": 66,
+          "org-113": 113,
+          "org-114": 76,
+          "org-115": 108,
+          "org-116": 4,
+          "org-117": 24,
+          "org-118": 92,
+          "org-119": 37
+        },
+        "nominal_scores": {
+          "org-000": 0.5146999999999999,
+          "org-001": 0.5814999999999999,
+          "org-002": 0.5175,
+          "org-003": 0.5261999999999999,
+          "org-004": 0.5840999999999998,
+          "org-005": 0.5514999999999999,
+          "org-006": 0.5391999999999999,
+          "org-007": 0.6217999999999999,
+          "org-008": 0.47139999999999993,
+          "org-009": 0.4900999999999999,
+          "org-010": 0.45339999999999997,
+          "org-011": 0.4812999999999999,
+          "org-012": 0.5128999999999999,
+          "org-013": 0.5953999999999999,
+          "org-014": 0.5435,
+          "org-015": 0.5216,
+          "org-016": 0.5734999999999999,
+          "org-017": 0.6169999999999999,
+          "org-018": 0.6121999999999999,
+          "org-019": 0.5374999999999999,
+          "org-020": 0.5459999999999999,
+          "org-021": 0.5744999999999999,
+          "org-022": 0.5533999999999999,
+          "org-023": 0.5462999999999999,
+          "org-024": 0.49019999999999997,
+          "org-025": 0.4921,
+          "org-026": 0.6063999999999999,
+          "org-027": 0.5784999999999999,
+          "org-028": 0.46799999999999997,
+          "org-029": 0.5861,
+          "org-030": 0.5260999999999999,
+          "org-031": 0.6176999999999999,
+          "org-032": 0.5602999999999999,
+          "org-033": 0.6599999999999999,
+          "org-034": 0.5315,
+          "org-035": 0.5216999999999999,
+          "org-036": 0.5123,
+          "org-037": 0.5637,
+          "org-038": 0.5054,
+          "org-039": 0.5186,
+          "org-040": 0.5384,
+          "org-041": 0.5192999999999999,
+          "org-042": 0.6169999999999999,
+          "org-043": 0.5095999999999999,
+          "org-044": 0.4512999999999999,
+          "org-045": 0.59,
+          "org-046": 0.5146999999999999,
+          "org-047": 0.5929999999999999,
+          "org-048": 0.5507999999999998,
+          "org-049": 0.6683999999999999,
+          "org-050": 0.5919999999999997,
+          "org-051": 0.5084,
+          "org-052": 0.6177999999999998,
+          "org-053": 0.6146999999999999,
+          "org-054": 0.5599999999999999,
+          "org-055": 0.48939999999999984,
+          "org-056": 0.5759,
+          "org-057": 0.49189999999999995,
+          "org-058": 0.5488,
+          "org-059": 0.5571999999999999,
+          "org-060": 0.5884999999999999,
+          "org-061": 0.5406999999999998,
+          "org-062": 0.5730999999999999,
+          "org-063": 0.4382999999999999,
+          "org-064": 0.5561999999999999,
+          "org-065": 0.6547,
+          "org-066": 0.5579999999999998,
+          "org-067": 0.5495999999999999,
+          "org-068": 0.6184999999999999,
+          "org-069": 0.6185999999999999,
+          "org-070": 0.5976999999999999,
+          "org-071": 0.5832999999999999,
+          "org-072": 0.49599999999999994,
+          "org-073": 0.5176999999999998,
+          "org-074": 0.6105999999999998,
+          "org-075": 0.5339999999999999,
+          "org-076": 0.4936999999999999,
+          "org-077": 0.4949999999999999,
+          "org-078": 0.6186999999999998,
+          "org-079": 0.5991999999999998,
+          "org-080": 0.5609999999999998,
+          "org-081": 0.5796999999999999,
+          "org-082": 0.6051,
+          "org-083": 0.5883999999999999,
+          "org-084": 0.5758,
+          "org-085": 0.48519999999999985,
+          "org-086": 0.5415999999999999,
+          "org-087": 0.5861999999999999,
+          "org-088": 0.6147999999999999,
+          "org-089": 0.4526999999999999,
+          "org-090": 0.4613999999999999,
+          "org-091": 0.5242,
+          "org-092": 0.5818,
+          "org-093": 0.5282999999999999,
+          "org-094": 0.5897999999999999,
+          "org-095": 0.6134,
+          "org-096": 0.47639999999999993,
+          "org-097": 0.5597999999999999,
+          "org-098": 0.6304,
+          "org-099": 0.40889999999999993,
+          "org-100": 0.5556999999999999,
+          "org-101": 0.5152,
+          "org-102": 0.5105999999999999,
+          "org-103": 0.5265,
+          "org-104": 0.6163,
+          "org-105": 0.5063,
+          "org-106": 0.5716999999999999,
+          "org-107": 0.6327999999999999,
+          "org-108": 0.6287999999999999,
+          "org-109": 0.5959,
+          "org-110": 0.5996999999999999,
+          "org-111": 0.5974999999999999,
+          "org-112": 0.5466999999999999,
+          "org-113": 0.47089999999999993,
+          "org-114": 0.5338999999999999,
+          "org-115": 0.4889999999999999,
+          "org-116": 0.6434999999999998,
+          "org-117": 0.6037999999999999,
+          "org-118": 0.5128999999999999,
+          "org-119": 0.5879999999999999
+        },
+        "possible": [
+          "org-000",
+          "org-001",
+          "org-002",
+          "org-003",
+          "org-004",
+          "org-005",
+          "org-006",
+          "org-007",
+          "org-008",
+          "org-009",
+          "org-010",
+          "org-011",
+          "org-012",
+          "org-013",
+          "org-014",
+          "org-015",
+          "org-016",
+          "org-017",
+          "org-018",
+          "org-019",
+          "org-020",
+          "org-021",
+          "org-022",
+          "org-023",
+          "org-024",
+          "org-025",
+          "org-026",
+          "org-027",
+          "org-028",
+          "org-029",
+          "org-030",
+          "org-031",
+          "org-032",
+          "org-033",
+          "org-034",
+          "org-035",
+          "org-036",
+          "org-037",
+          "org-038",
+          "org-039",
+          "org-040",
+          "org-041",
+          "org-042",
+          "org-043",
+          "org-044",
+          "org-045",
+          "org-046",
+          "org-047",
+          "org-048",
+          "org-049",
+          "org-050",
+          "org-051",
+          "org-052",
+          "org-053",
+          "org-054",
+          "org-055",
+          "org-056",
+          "org-057",
+          "org-058",
+          "org-059",
+          "org-060",
+          "org-061",
+          "org-062",
+          "org-063",
+          "org-064",
+          "org-065",
+          "org-066",
+          "org-067",
+          "org-068",
+          "org-069",
+          "org-070",
+          "org-071",
+          "org-072",
+          "org-073",
+          "org-074",
+          "org-075",
+          "org-076",
+          "org-077",
+          "org-078",
+          "org-079",
+          "org-080",
+          "org-081",
+          "org-082",
+          "org-083",
+          "org-084",
+          "org-085",
+          "org-086",
+          "org-087",
+          "org-088",
+          "org-089",
+          "org-090",
+          "org-091",
+          "org-092",
+          "org-093",
+          "org-094",
+          "org-095",
+          "org-096",
+          "org-097",
+          "org-098",
+          "org-099",
+          "org-100",
+          "org-101",
+          "org-102",
+          "org-103",
+          "org-104",
+          "org-105",
+          "org-106",
+          "org-107",
+          "org-108",
+          "org-109",
+          "org-110",
+          "org-111",
+          "org-112",
+          "org-113",
+          "org-114",
+          "org-115",
+          "org-116",
+          "org-117",
+          "org-118",
+          "org-119"
+        ],
+        "guaranteed": [],
+        "ambiguous": [
+          "org-000",
+          "org-001",
+          "org-002",
+          "org-003",
+          "org-004",
+          "org-005",
+          "org-006",
+          "org-007",
+          "org-008",
+          "org-009",
+          "org-010",
+          "org-011",
+          "org-012",
+          "org-013",
+          "org-014",
+          "org-015",
+          "org-016",
+          "org-017",
+          "org-018",
+          "org-019",
+          "org-020",
+          "org-021",
+          "org-022",
+          "org-023",
+          "org-024",
+          "org-025",
+          "org-026",
+          "org-027",
+          "org-028",
+          "org-029",
+          "org-030",
+          "org-031",
+          "org-032",
+          "org-033",
+          "org-034",
+          "org-035",
+          "org-036",
+          "org-037",
+          "org-038",
+          "org-039",
+          "org-040",
+          "org-041",
+          "org-042",
+          "org-043",
+          "org-044",
+          "org-045",
+          "org-046",
+          "org-047",
+          "org-048",
+          "org-049",
+          "org-050",
+          "org-051",
+          "org-052",
+          "org-053",
+          "org-054",
+          "org-055",
+          "org-056",
+          "org-057",
+          "org-058",
+          "org-059",
+          "org-060",
+          "org-061",
+          "org-062",
+          "org-063",
+          "org-064",
+          "org-065",
+          "org-066",
+          "org-067",
+          "org-068",
+          "org-069",
+          "org-070",
+          "org-071",
+          "org-072",
+          "org-073",
+          "org-074",
+          "org-075",
+          "org-076",
+          "org-077",
+          "org-078",
+          "org-079",
+          "org-080",
+          "org-081",
+          "org-082",
+          "org-083",
+          "org-084",
+          "org-085",
+          "org-086",
+          "org-087",
+          "org-088",
+          "org-089",
+          "org-090",
+          "org-091",
+          "org-092",
+          "org-093",
+          "org-094",
+          "org-095",
+          "org-096",
+          "org-097",
+          "org-098",
+          "org-099",
+          "org-100",
+          "org-101",
+          "org-102",
+          "org-103",
+          "org-104",
+          "org-105",
+          "org-106",
+          "org-107",
+          "org-108",
+          "org-109",
+          "org-110",
+          "org-111",
+          "org-112",
+          "org-113",
+          "org-114",
+          "org-115",
+          "org-116",
+          "org-117",
+          "org-118",
+          "org-119"
+        ],
+        "membership_invariant": false,
+        "max_symmetric_difference_upper_bound": 120,
+        "bounds": {
+          "org-000": {
+            "score": [
+              0.4023999999999999,
+              0.6269999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-001": {
+            "score": [
+              0.4158999999999999,
+              0.7470999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-002": {
+            "score": [
+              0.32259999999999994,
+              0.7123999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-003": {
+            "score": [
+              0.29539999999999994,
+              0.7569999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-004": {
+            "score": [
+              0.39559999999999995,
+              0.7725999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-005": {
+            "score": [
+              0.42999999999999994,
+              0.6729999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-006": {
+            "score": [
+              0.29229999999999995,
+              0.7860999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-007": {
+            "score": [
+              0.38899999999999996,
+              0.8545999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-008": {
+            "score": [
+              0.32469999999999993,
+              0.6180999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-009": {
+            "score": [
+              0.3182999999999999,
+              0.6618999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-010": {
+            "score": [
+              0.3167999999999999,
+              0.59
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-011": {
+            "score": [
+              0.23569999999999997,
+              0.7268999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-012": {
+            "score": [
+              0.30469999999999997,
+              0.7210999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-013": {
+            "score": [
+              0.412,
+              0.7787999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-014": {
+            "score": [
+              0.35009999999999997,
+              0.7368999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-015": {
+            "score": [
+              0.3393,
+              0.7038999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-016": {
+            "score": [
+              0.42500000000000004,
+              0.722
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-017": {
+            "score": [
+              0.4325999999999999,
+              0.8013999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-018": {
+            "score": [
+              0.43039999999999995,
+              0.7939999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-019": {
+            "score": [
+              0.3515,
+              0.7234999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-020": {
+            "score": [
+              0.31959999999999994,
+              0.7723999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-021": {
+            "score": [
+              0.4673999999999999,
+              0.6816
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-022": {
+            "score": [
+              0.4255,
+              0.6812999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-023": {
+            "score": [
+              0.3078999999999999,
+              0.7846999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-024": {
+            "score": [
+              0.2864,
+              0.694
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-025": {
+            "score": [
+              0.3055999999999999,
+              0.6785999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-026": {
+            "score": [
+              0.4468999999999999,
+              0.7658999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-027": {
+            "score": [
+              0.4211999999999999,
+              0.7357999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-028": {
+            "score": [
+              0.2554999999999999,
+              0.6805
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-029": {
+            "score": [
+              0.3757999999999999,
+              0.7963999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-030": {
+            "score": [
+              0.3746999999999999,
+              0.6774999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-031": {
+            "score": [
+              0.4100999999999999,
+              0.8252999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-032": {
+            "score": [
+              0.43849999999999995,
+              0.6820999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-033": {
+            "score": [
+              0.4950999999999999,
+              0.8248999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-034": {
+            "score": [
+              0.3883,
+              0.6746999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-035": {
+            "score": [
+              0.3328999999999999,
+              0.7104999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-036": {
+            "score": [
+              0.3566,
+              0.6679999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-037": {
+            "score": [
+              0.3701999999999999,
+              0.7572
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-038": {
+            "score": [
+              0.29969999999999997,
+              0.7110999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-039": {
+            "score": [
+              0.24559999999999996,
+              0.7915999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-040": {
+            "score": [
+              0.39039999999999997,
+              0.6863999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-041": {
+            "score": [
+              0.3283,
+              0.7102999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-042": {
+            "score": [
+              0.36899999999999994,
+              0.8649999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-043": {
+            "score": [
+              0.36729999999999996,
+              0.6518999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-044": {
+            "score": [
+              0.23079999999999998,
+              0.6718
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-045": {
+            "score": [
+              0.4084999999999999,
+              0.7715
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-046": {
+            "score": [
+              0.32069999999999993,
+              0.7086999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-047": {
+            "score": [
+              0.3848,
+              0.8011999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-048": {
+            "score": [
+              0.3843,
+              0.7172999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-049": {
+            "score": [
+              0.4326999999999999,
+              0.9041
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-050": {
+            "score": [
+              0.41009999999999996,
+              0.7738999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-051": {
+            "score": [
+              0.2749,
+              0.7418999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-052": {
+            "score": [
+              0.47949999999999987,
+              0.7560999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-053": {
+            "score": [
+              0.4763999999999999,
+              0.7529999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-054": {
+            "score": [
+              0.36989999999999995,
+              0.7500999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-055": {
+            "score": [
+              0.2939,
+              0.6849
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-056": {
+            "score": [
+              0.3906999999999999,
+              0.7610999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-057": {
+            "score": [
+              0.3077,
+              0.6760999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-058": {
+            "score": [
+              0.3894999999999999,
+              0.7080999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-059": {
+            "score": [
+              0.3590999999999999,
+              0.7552999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-060": {
+            "score": [
+              0.3678999999999999,
+              0.8090999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-061": {
+            "score": [
+              0.3404999999999999,
+              0.7408999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-062": {
+            "score": [
+              0.3733999999999999,
+              0.7727999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-063": {
+            "score": [
+              0.28959999999999997,
+              0.587
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-064": {
+            "score": [
+              0.42129999999999995,
+              0.6910999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-065": {
+            "score": [
+              0.47859999999999986,
+              0.8307999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-066": {
+            "score": [
+              0.3954999999999999,
+              0.7204999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-067": {
+            "score": [
+              0.3163999999999999,
+              0.7827999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-068": {
+            "score": [
+              0.5355999999999999,
+              0.7013999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-069": {
+            "score": [
+              0.47749999999999987,
+              0.7596999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-070": {
+            "score": [
+              0.34379999999999994,
+              0.8515999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-071": {
+            "score": [
+              0.46079999999999993,
+              0.7057999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-072": {
+            "score": [
+              0.3023,
+              0.6897
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-073": {
+            "score": [
+              0.2934999999999999,
+              0.7418999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-074": {
+            "score": [
+              0.4407999999999999,
+              0.7803999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-075": {
+            "score": [
+              0.3231,
+              0.7448999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-076": {
+            "score": [
+              0.3050999999999999,
+              0.6822999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-077": {
+            "score": [
+              0.3172,
+              0.6727999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-078": {
+            "score": [
+              0.5276,
+              0.7097999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-079": {
+            "score": [
+              0.44880000000000003,
+              0.7495999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-080": {
+            "score": [
+              0.37509999999999993,
+              0.7468999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-081": {
+            "score": [
+              0.4053,
+              0.7540999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-082": {
+            "score": [
+              0.4558999999999999,
+              0.7542999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-083": {
+            "score": [
+              0.3840999999999999,
+              0.7926999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-084": {
+            "score": [
+              0.3671,
+              0.7844999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-085": {
+            "score": [
+              0.27819999999999995,
+              0.6921999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-086": {
+            "score": [
+              0.3681,
+              0.7150999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-087": {
+            "score": [
+              0.3898999999999999,
+              0.7824999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-088": {
+            "score": [
+              0.3953,
+              0.8342999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-089": {
+            "score": [
+              0.28859999999999997,
+              0.6167999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-090": {
+            "score": [
+              0.3054,
+              0.6174
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-091": {
+            "score": [
+              0.31489999999999996,
+              0.7334999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-092": {
+            "score": [
+              0.36379999999999996,
+              0.7998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-093": {
+            "score": [
+              0.36219999999999997,
+              0.6943999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-094": {
+            "score": [
+              0.3657999999999999,
+              0.8137999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-095": {
+            "score": [
+              0.46059999999999995,
+              0.7662
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-096": {
+            "score": [
+              0.2940999999999999,
+              0.6587
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-097": {
+            "score": [
+              0.38999999999999996,
+              0.7295999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-098": {
+            "score": [
+              0.4578,
+              0.8029999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-099": {
+            "score": [
+              0.25449999999999995,
+              0.5632999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-100": {
+            "score": [
+              0.41119999999999995,
+              0.7001999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-101": {
+            "score": [
+              0.31649999999999995,
+              0.7138999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-102": {
+            "score": [
+              0.25659999999999994,
+              0.7645999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-103": {
+            "score": [
+              0.30369999999999997,
+              0.7492999999999997
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-104": {
+            "score": [
+              0.5163999999999999,
+              0.7162
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-105": {
+            "score": [
+              0.37489999999999996,
+              0.6376999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-106": {
+            "score": [
+              0.35549999999999987,
+              0.7878999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-107": {
+            "score": [
+              0.4959999999999999,
+              0.7695999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-108": {
+            "score": [
+              0.4727999999999999,
+              0.7847999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-109": {
+            "score": [
+              0.41129999999999994,
+              0.7804999999999997
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-110": {
+            "score": [
+              0.44469999999999993,
+              0.7546999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-111": {
+            "score": [
+              0.3591,
+              0.8359
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-112": {
+            "score": [
+              0.34839999999999993,
+              0.745
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-113": {
+            "score": [
+              0.27969999999999995,
+              0.6621
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-114": {
+            "score": [
+              0.32389999999999997,
+              0.7438999999999999
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-115": {
+            "score": [
+              0.3346,
+              0.6433999999999997
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-116": {
+            "score": [
+              0.4206,
+              0.8628999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-117": {
+            "score": [
+              0.37749999999999995,
+              0.8300999999999998
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-118": {
+            "score": [
+              0.3416999999999999,
+              0.6841
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          },
+          "org-119": {
+            "score": [
+              0.4679999999999999,
+              0.708
+            ],
+            "rank": [
+              1,
+              120
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "budget": 30,
+          "positive_tasks": 270,
+          "strategies": {
+            "auto": {
+              "coverage_points": 823480,
+              "used_minutes": 30,
+              "tasks": [
+                "bundle-028",
+                "t-072-0",
+                "t-092-1"
+              ],
+              "resolved_targets": 4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 10.1667,
+                "max": 24
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 1
+              },
+              "budget_utilization": 1.0
+            },
+            "density": {
+              "coverage_points": 823480,
+              "used_minutes": 30,
+              "tasks": [
+                "bundle-028",
+                "t-072-0",
+                "t-092-1"
+              ],
+              "resolved_targets": 4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 10.1667,
+                "max": 24
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 1
+              },
+              "budget_utilization": 1.0
+            },
+            "greedy": {
+              "coverage_points": 766360,
+              "used_minutes": 30,
+              "tasks": [
+                "bundle-028",
+                "bundle-088"
+              ],
+              "resolved_targets": 4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 9,
+                "max": 24
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 1
+              },
+              "budget_utilization": 1.0
+            },
+            "range": {
+              "coverage_points": 358190,
+              "used_minutes": 26,
+              "tasks": [
+                "bundle-112"
+              ],
+              "resolved_targets": 2,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 18.6667,
+                "max": 32
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5833,
+                "max": 1
+              },
+              "budget_utilization": 0.8667
+            },
+            "endpoint": {
+              "coverage_points": 474810,
+              "used_minutes": 29,
+              "tasks": [
+                "t-007-0",
+                "t-070-0"
+              ],
+              "resolved_targets": 2,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 3,
+                "max": 6
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9667
+            },
+            "random_10_seeds": {
+              "coverage_points": 350693,
+              "used_minutes": 29,
+              "resolved_targets": 2.4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 3.2667,
+                "max": 76
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.0833,
+                "max": 2
+              },
+              "budget_utilization": 0.9667
+            }
+          }
+        },
+        {
+          "budget": 60,
+          "positive_tasks": 270,
+          "strategies": {
+            "auto": {
+              "coverage_points": 1641010,
+              "used_minutes": 60,
+              "tasks": [
+                "bundle-028",
+                "bundle-040",
+                "bundle-108",
+                "t-072-0",
+                "t-092-1",
+                "t-100-1"
+              ],
+              "resolved_targets": 9,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 24.1667,
+                "max": 44
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.8333,
+                "max": 2
+              },
+              "budget_utilization": 1.0
+            },
+            "density": {
+              "coverage_points": 1641010,
+              "used_minutes": 60,
+              "tasks": [
+                "bundle-028",
+                "bundle-040",
+                "bundle-108",
+                "t-072-0",
+                "t-092-1",
+                "t-100-1"
+              ],
+              "resolved_targets": 9,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 24.1667,
+                "max": 44
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.8333,
+                "max": 2
+              },
+              "budget_utilization": 1.0
+            },
+            "greedy": {
+              "coverage_points": 1361955,
+              "used_minutes": 59,
+              "tasks": [
+                "bundle-028",
+                "bundle-072",
+                "bundle-116"
+              ],
+              "resolved_targets": 6,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 16,
+                "max": 36
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.5,
+                "max": 1
+              },
+              "budget_utilization": 0.9833
+            },
+            "range": {
+              "coverage_points": 1024590,
+              "used_minutes": 60,
+              "tasks": [
+                "bundle-112",
+                "t-055-0",
+                "t-059-0",
+                "t-075-1"
+              ],
+              "resolved_targets": 5,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 29,
+                "max": 56
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 1,
+                "max": 2
+              },
+              "budget_utilization": 1.0
+            },
+            "endpoint": {
+              "coverage_points": 932960,
+              "used_minutes": 58,
+              "tasks": [
+                "t-007-0",
+                "t-070-0",
+                "t-087-0",
+                "t-117-0"
+              ],
+              "resolved_targets": 4,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 6.6667,
+                "max": 12
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0,
+                "max": 0
+              },
+              "budget_utilization": 0.9667
+            },
+            "random_10_seeds": {
+              "coverage_points": 689367,
+              "used_minutes": 59.2,
+              "resolved_targets": 4.8,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 5.75,
+                "max": 86
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.1083,
+                "max": 2
+              },
+              "budget_utilization": 0.9867
+            }
+          }
+        },
+        {
+          "budget": 120,
+          "positive_tasks": 270,
+          "strategies": {
+            "auto": {
+              "coverage_points": 3123750,
+              "used_minutes": 119,
+              "tasks": [
+                "bundle-016",
+                "bundle-028",
+                "bundle-040",
+                "bundle-060",
+                "bundle-088",
+                "bundle-092",
+                "bundle-108",
+                "t-072-0",
+                "t-092-1",
+                "t-100-1",
+                "t-104-0"
+              ],
+              "resolved_targets": 18,
+              "rank_span_reduction": {
+                "min": 4,
+                "mean": 60,
+                "max": 114
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 2,
+                "max": 4
+              },
+              "budget_utilization": 0.9917
+            },
+            "density": {
+              "coverage_points": 3123750,
+              "used_minutes": 119,
+              "tasks": [
+                "bundle-016",
+                "bundle-028",
+                "bundle-040",
+                "bundle-060",
+                "bundle-088",
+                "bundle-092",
+                "bundle-108",
+                "t-072-0",
+                "t-092-1",
+                "t-100-1",
+                "t-104-0"
+              ],
+              "resolved_targets": 18,
+              "rank_span_reduction": {
+                "min": 4,
+                "mean": 60,
+                "max": 114
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 2,
+                "max": 4
+              },
+              "budget_utilization": 0.9917
+            },
+            "greedy": {
+              "coverage_points": 2753065,
+              "used_minutes": 120,
+              "tasks": [
+                "bundle-016",
+                "bundle-028",
+                "bundle-040",
+                "bundle-072",
+                "bundle-084",
+                "bundle-116",
+                "t-092-0"
+              ],
+              "resolved_targets": 13,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 36.5,
+                "max": 78
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 1.3333,
+                "max": 3
+              },
+              "budget_utilization": 1.0
+            },
+            "range": {
+              "coverage_points": 1732640,
+              "used_minutes": 116,
+              "tasks": [
+                "bundle-112",
+                "t-014-1",
+                "t-030-1",
+                "t-042-1",
+                "t-055-0",
+                "t-059-0",
+                "t-101-1",
+                "t-111-1"
+              ],
+              "resolved_targets": 9,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 33,
+                "max": 64
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 1,
+                "max": 2
+              },
+              "budget_utilization": 0.9667
+            },
+            "endpoint": {
+              "coverage_points": 2402015,
+              "used_minutes": 120,
+              "tasks": [
+                "bundle-016",
+                "bundle-028",
+                "bundle-116",
+                "t-007-0",
+                "t-042-0",
+                "t-070-0",
+                "t-087-0",
+                "t-092-1"
+              ],
+              "resolved_targets": 11,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 27.6667,
+                "max": 60
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.6667,
+                "max": 2
+              },
+              "budget_utilization": 1.0
+            },
+            "random_10_seeds": {
+              "coverage_points": 1388611,
+              "used_minutes": 118.2,
+              "resolved_targets": 10.3,
+              "rank_span_reduction": {
+                "min": 0,
+                "mean": 10.9,
+                "max": 88
+              },
+              "membership_ambiguity_reduction": {
+                "min": 0,
+                "mean": 0.2417,
+                "max": 2
+              },
+              "budget_utilization": 0.985
+            }
+          }
+        }
+      ]
+    }
+  },
+  "exact_audit": [
+    {
+      "prospects": 4,
+      "seed": 10,
+      "positive_tasks": 8,
+      "exact_points": 16890,
+      "density_points": 16890,
+      "density_ratio": 1.0
+    },
+    {
+      "prospects": 4,
+      "seed": 11,
+      "positive_tasks": 8,
+      "exact_points": 9690,
+      "density_points": 9690,
+      "density_ratio": 1.0
+    },
+    {
+      "prospects": 4,
+      "seed": 12,
+      "positive_tasks": 8,
+      "exact_points": 17610,
+      "density_points": 17610,
+      "density_ratio": 1.0
+    },
+    {
+      "prospects": 4,
+      "seed": 13,
+      "positive_tasks": 8,
+      "exact_points": 12030,
+      "density_points": 11280,
+      "density_ratio": 0.9377
+    },
+    {
+      "prospects": 6,
+      "seed": 10,
+      "positive_tasks": 12,
+      "exact_points": 39500,
+      "density_points": 39500,
+      "density_ratio": 1.0
+    },
+    {
+      "prospects": 6,
+      "seed": 11,
+      "positive_tasks": 12,
+      "exact_points": 23350,
+      "density_points": 20200,
+      "density_ratio": 0.8651
+    },
+    {
+      "prospects": 6,
+      "seed": 12,
+      "positive_tasks": 12,
+      "exact_points": 33250,
+      "density_points": 27600,
+      "density_ratio": 0.8301
+    },
+    {
+      "prospects": 6,
+      "seed": 13,
+      "positive_tasks": 12,
+      "exact_points": 22550,
+      "density_points": 22550,
+      "density_ratio": 1.0
+    },
+    {
+      "prospects": 8,
+      "seed": 10,
+      "positive_tasks": 18,
+      "exact_points": 61880,
+      "density_points": 56140,
+      "density_ratio": 0.9072
+    },
+    {
+      "prospects": 8,
+      "seed": 11,
+      "positive_tasks": 18,
+      "exact_points": 43610,
+      "density_points": 43610,
+      "density_ratio": 1.0
+    },
+    {
+      "prospects": 8,
+      "seed": 12,
+      "positive_tasks": 18,
+      "exact_points": 50470,
+      "density_points": 50470,
+      "density_ratio": 1.0
+    },
+    {
+      "prospects": 8,
+      "seed": 13,
+      "positive_tasks": 18,
+      "exact_points": 37800,
+      "density_points": 37800,
+      "density_ratio": 1.0
+    }
+  ]
+}

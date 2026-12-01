@@ -28,6 +28,13 @@ python examples/experiment.py
 
 The CLI writes JSON to stdout. Redirect output to a file if you want to archive a decision. The rank output includes criteria, rationales, sources, known-evidence coverage, score bounds, graph paths, two baselines, and simulated rank shares. Scores are decision utilities on a 0–1 scale. Simulated shares describe rankings under specified assumptions.
 
+## Phase 3 research planning
+
+Use `joint` for exact fixed-weight rank bounds, `plan` for separate fit and eligibility research budgets, and `applicant` for read-only scenario inspection.
+
+- [Mathematics, algorithms, and CLI examples](docs/phase3-methods.md)
+- [Experimental findings and figures](docs/phase3-evaluation.md)
+
 ## InnovateATL Phase 2
 
 The [reviewed pilot snapshot](examples/innovateatl-phase2.json) covers 25 Atlanta-area prospects. It includes a public evidence ledger, dated review events, campaign-fit assessments, and separate cash and in-kind eligibility decisions.
