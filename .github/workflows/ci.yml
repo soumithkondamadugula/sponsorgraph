@@ -24,3 +24,6 @@ jobs:
       - run: python -m pytest
       - run: sponsorgraph validate examples/innovateatl-pilot.json
       - run: python examples/experiment.py --quick
+      - run: sponsorgraph snapshot examples/innovateatl-phase2.json > /tmp/innovateatl-snapshot.json
+      - run: sponsorgraph pilot examples/innovateatl-phase2.json innovateatl --mode in_kind > /tmp/innovateatl-pilot.json
+      - run: python examples/evaluate_phase2.py --quick

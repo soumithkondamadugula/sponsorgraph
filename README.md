@@ -28,7 +28,22 @@ python examples/experiment.py
 
 The CLI writes JSON to stdout. Redirect output to a file if you want to archive a decision. The rank output includes criteria, rationales, sources, known-evidence coverage, score bounds, graph paths, two baselines, and simulated rank shares. Scores are decision utilities on a 0–1 scale. Simulated shares describe rankings under specified assumptions.
 
-## InnovateATL pilot
+## InnovateATL Phase 2
+
+The [reviewed pilot snapshot](examples/innovateatl-phase2.json) covers 25 Atlanta-area prospects. It includes a public evidence ledger, dated review events, campaign-fit assessments, and separate cash and in-kind eligibility decisions.
+
+```sh
+sponsorgraph snapshot examples/innovateatl-phase2.json
+sponsorgraph pilot examples/innovateatl-phase2.json innovateatl --mode cash
+sponsorgraph pilot examples/innovateatl-phase2.json innovateatl --mode in_kind
+python examples/evaluate_phase2.py
+```
+
+- [Ledger format and CLI workflow](docs/phase2-ledger.md)
+- [Phase 2 findings and source coverage](docs/phase2-evaluation.md)
+- [Independent review protocol and templates](docs/review-protocol.md)
+
+## Phase 1 pilot
 
 ```sh
 sponsorgraph rank examples/innovateatl-pilot.json innovateatl --draws 5000 --seed 23

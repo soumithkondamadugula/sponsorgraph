@@ -1,0 +1,465 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.5"
+  },
+  "prospect_count": 25,
+  "weighted_shortlist_before_eligibility": [
+    "delta-cu",
+    "cox",
+    "ceismc",
+    "delta",
+    "atdc"
+  ],
+  "comparisons": {
+    "equal_weight": {
+      "top_k": [
+        "delta-cu",
+        "cox",
+        "georgias-own",
+        "ceismc",
+        "delta"
+      ],
+      "top_k_overlap": 4,
+      "top_k_jaccard": 0.6666666666666666,
+      "mean_absolute_rank_shift": 2.76
+    },
+    "mission_only": {
+      "top_k": [
+        "ceismc",
+        "atdc",
+        "cox",
+        "create-x",
+        "delta-cu"
+      ],
+      "top_k_overlap": 4,
+      "top_k_jaccard": 0.6666666666666666,
+      "mean_absolute_rank_shift": 2.76
+    },
+    "unknown_lower_bound": {
+      "top_k": [
+        "delta-cu",
+        "cox",
+        "comcast",
+        "delta",
+        "deloitte"
+      ],
+      "top_k_overlap": 3,
+      "top_k_jaccard": 0.42857142857142855,
+      "mean_absolute_rank_shift": 2.12
+    },
+    "graph_only_prior_familiarity": {
+      "top_k": [
+        "ceismc",
+        "create-x",
+        "engage",
+        "microsoft",
+        "redline",
+        "tsv"
+      ],
+      "top_k_overlap": 1,
+      "top_k_jaccard": 0.1,
+      "mean_absolute_rank_shift": 8.76,
+      "note": "A binary diagnostic with ties included. It is not an actionable ranking."
+    }
+  },
+  "criterion_coverage": {
+    "mission_alignment": 25,
+    "geographic_relevance": 25,
+    "sponsorship_history": 6,
+    "sponsorship_capacity": 3,
+    "outreach_accessibility": 18
+  },
+  "coverage_by_cohort": {
+    "documented_prior_participant_or_partner": 0.6666666666666666,
+    "newly_identified_in_this_snapshot": 0.7368421052631579
+  },
+  "coverage_by_segment": {
+    "corporate_community_investment": {
+      "prospects": 6,
+      "mean_assessed_weight_share": 0.74,
+      "policy_top_k": 2,
+      "unknown_lower_bound_top_k": 2
+    },
+    "education": {
+      "prospects": 2,
+      "mean_assessed_weight_share": 0.6799999999999999,
+      "policy_top_k": 1,
+      "unknown_lower_bound_top_k": 0
+    },
+    "entrepreneurship": {
+      "prospects": 5,
+      "mean_assessed_weight_share": 0.6799999999999999,
+      "policy_top_k": 1,
+      "unknown_lower_bound_top_k": 0
+    },
+    "financial_services": {
+      "prospects": 7,
+      "mean_assessed_weight_share": 0.7428571428571428,
+      "policy_top_k": 1,
+      "unknown_lower_bound_top_k": 1
+    },
+    "professional_services": {
+      "prospects": 1,
+      "mean_assessed_weight_share": 0.88,
+      "policy_top_k": 0,
+      "unknown_lower_bound_top_k": 1
+    },
+    "technology": {
+      "prospects": 4,
+      "mean_assessed_weight_share": 0.6799999999999999,
+      "policy_top_k": 0,
+      "unknown_lower_bound_top_k": 1
+    }
+  },
+  "coverage_by_prospect": {
+    "delta-cu": 1.0,
+    "cox": 0.88,
+    "ceismc": 0.6799999999999999,
+    "delta": 0.8,
+    "atdc": 0.6799999999999999,
+    "comcast": 0.9199999999999999,
+    "georgias-own": 0.7999999999999999,
+    "create-x": 0.6799999999999999,
+    "tsv": 0.6799999999999999,
+    "engage": 0.6799999999999999,
+    "ups": 0.8,
+    "tag": 0.6799999999999999,
+    "blank": 0.6799999999999999,
+    "microsoft": 0.6,
+    "bofa": 0.6799999999999999,
+    "mailchimp": 0.6,
+    "truist": 0.6799999999999999,
+    "deloitte": 0.88,
+    "regions": 0.6799999999999999,
+    "redline": 0.6799999999999999,
+    "peach-state": 0.6799999999999999,
+    "google": 0.6,
+    "georgia-power": 0.6799999999999999,
+    "home-depot": 0.6,
+    "pnc": 0.6799999999999999
+  },
+  "eligibility": {
+    "cash": {
+      "unknown": 22,
+      "ineligible": 3
+    },
+    "in_kind": {
+      "unknown": 25
+    }
+  },
+  "actionable_shortlist": [],
+  "official_routes_documented": 22,
+  "graph_feature_counts": {
+    "direct_prior_event_link": 6,
+    "partner_path_to_prior_event": 2,
+    "path_has_separate_citations": 3
+  },
+  "graph_features": {
+    "delta-cu": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "cox": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "ceismc": {
+      "direct_prior_event_link": true,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "delta": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "atdc": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "comcast": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "georgias-own": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "create-x": {
+      "direct_prior_event_link": true,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "tsv": {
+      "direct_prior_event_link": true,
+      "partner_path_to_prior_event": true,
+      "path_has_separate_citations": true
+    },
+    "engage": {
+      "direct_prior_event_link": true,
+      "partner_path_to_prior_event": true,
+      "path_has_separate_citations": true
+    },
+    "ups": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "tag": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "blank": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "microsoft": {
+      "direct_prior_event_link": true,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": true
+    },
+    "bofa": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "mailchimp": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "truist": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "deloitte": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "regions": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "redline": {
+      "direct_prior_event_link": true,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "peach-state": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "google": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "georgia-power": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "home-depot": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    },
+    "pnc": {
+      "direct_prior_event_link": false,
+      "partner_path_to_prior_event": false,
+      "path_has_separate_citations": false
+    }
+  },
+  "edges": 18,
+  "evidence_quality": {
+    "as_of": "2026-11-30",
+    "freshness_days": 365,
+    "source_records": 61,
+    "unique_source_urls": 61,
+    "unique_source_documents": 60,
+    "duplicate_source_aliases": [],
+    "claims_by_status": {
+      "accepted": 176
+    },
+    "accepted_by_source_type": {
+      "primary": 168,
+      "secondary": 8
+    },
+    "accepted_by_directness": {
+      "direct": 165,
+      "indirect": 11
+    },
+    "stale_claim_ids": [],
+    "conflicting_claim_ids": [],
+    "review_events": 176
+  },
+  "outcome_count": 0,
+  "research_cells_changing_top_k": 64,
+  "highest_endpoint_sensitivities": [
+    {
+      "organization": "atdc",
+      "criterion": "sponsorship_history",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 5,
+      "endpoint_ranks": {
+        "low": 21,
+        "high": 2
+      },
+      "changed_top_k_members": {
+        "low": [
+          "atdc",
+          "comcast"
+        ],
+        "high": []
+      },
+      "max_rank_movement": 16
+    },
+    {
+      "organization": "ceismc",
+      "criterion": "sponsorship_history",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 3,
+      "endpoint_ranks": {
+        "low": 19,
+        "high": 1
+      },
+      "changed_top_k_members": {
+        "low": [
+          "ceismc",
+          "comcast"
+        ],
+        "high": []
+      },
+      "max_rank_movement": 16
+    },
+    {
+      "organization": "peach-state",
+      "criterion": "sponsorship_history",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 21,
+      "endpoint_ranks": {
+        "low": 25,
+        "high": 5
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": [
+          "atdc",
+          "peach-state"
+        ]
+      },
+      "max_rank_movement": 16
+    },
+    {
+      "organization": "redline",
+      "criterion": "sponsorship_history",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 20,
+      "endpoint_ranks": {
+        "low": 25,
+        "high": 4
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": [
+          "atdc",
+          "redline"
+        ]
+      },
+      "max_rank_movement": 16
+    },
+    {
+      "organization": "regions",
+      "criterion": "sponsorship_history",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 19,
+      "endpoint_ranks": {
+        "low": 25,
+        "high": 3
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": [
+          "atdc",
+          "regions"
+        ]
+      },
+      "max_rank_movement": 16
+    }
+  ],
+  "weight_simulation": {
+    "low": {
+      "nominal_winners": [
+        "delta-cu"
+      ],
+      "nominal_winner_mass": 0.9996,
+      "sampling_error": {
+        "standard_error": 0.00028281442113046475,
+        "lower": 0.9803935441736016,
+        "upper": 1.0
+      },
+      "draws": 5000
+    },
+    "center": {
+      "nominal_winners": [
+        "delta-cu"
+      ],
+      "nominal_winner_mass": 0.9862,
+      "sampling_error": {
+        "standard_error": 0.001649986815492251,
+        "lower": 0.9669935441736015,
+        "upper": 1.0
+      },
+      "draws": 5000
+    },
+    "high": {
+      "nominal_winners": [
+        "ceismc"
+      ],
+      "nominal_winner_mass": 0.5558,
+      "sampling_error": {
+        "standard_error": 0.00702759912273644,
+        "lower": 0.5365935441736015,
+        "upper": 0.5750064558263984
+      },
+      "draws": 5000
+    }
+  }
+}
