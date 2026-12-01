@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Workspace browser tooling
+node_modules/
+playwright-report/
+test-results/
+.vercel/

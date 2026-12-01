@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "echo SponsorGraph static workspace",
+  "outputDirectory": "public",
+  "functions": {
+    "api/analyze.py": {
+      "includeFiles": "{src/sponsorgraph/**,examples/innovateatl-phase2.json,examples/phase3/**,docs/phase3-results.json}"
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {"key": "X-Content-Type-Options", "value": "nosniff"},
+        {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}
+      ]
+    }
+  ]
+}
