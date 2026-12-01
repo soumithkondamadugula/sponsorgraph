@@ -184,7 +184,7 @@ td.nowrap {white-space:nowrap}
   .identity {padding:0}
   .identity img {width:30px;height:30px}
   .identity small,.workspace-switch,.sidebar-foot {display:none}
-  nav {display:flex; overflow:auto; padding-bottom:3px; gap:3px}
+  nav {display:flex; flex-wrap:wrap; padding-bottom:3px; gap:3px}
   nav a {min-height:36px; padding:5px 8px}
   .topbar {min-height:44px}
 }

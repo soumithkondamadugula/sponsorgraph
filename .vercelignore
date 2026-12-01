@@ -3,4 +3,4 @@ node_modules
 tests
 test-results
 playwright-report
-docs/workspace-*.png
+docs/workspace-*.webp
