@@ -10,6 +10,10 @@ from .graph import build_graph, explain_connection
 from .ingest import TABLES, load_dataset
 from .evidence import append_review, load_snapshot, snapshot_report
 from .policy import pilot_report
+from .planning import Catalog
+from .research import (
+    ApplicantScenario, Groups, applicant_report, joint_report, load_context, read_record, research_plan,
+)
 
 
 def _arguments():
@@ -48,10 +52,48 @@ def _arguments():
     review.add_argument("--reviewer", required=True)
     review.add_argument("--date", required=True)
     review.add_argument("--rationale", required=True)
+    for command, help_text in (
+        ("joint", "compute joint uncertainty and exact top-k membership bounds"),
+        ("plan", "plan fit and eligibility research under separate minute budgets"),
+        ("applicant", "inspect a hypothetical applicant scenario without editing evidence"),
+    ):
+        sub = commands.add_parser(command, help=help_text)
+        sub.add_argument("dataset")
+        sub.add_argument("campaign")
+        sub.add_argument("--top-k", type=int, default=1)
+        sub.add_argument("--ledger", action="store_true", help="load the reviewed Phase 2 snapshot format")
+        if command != "joint":
+            sub.add_argument("--mode", choices=("cash", "in_kind"), default="cash")
+        if command == "joint":
+            sub.add_argument("--pairs", action="store_true")
+            sub.add_argument("--groups")
+        if command == "plan":
+            sub.add_argument("--catalog", required=True)
+            sub.add_argument("--fit-budget", type=int, default=0)
+            sub.add_argument("--eligibility-budget", type=int, default=0)
+        if command == "applicant":
+            sub.add_argument("--scenario", required=True)
     return parser
 
 
 def _run(args):
+    if args.command in {"joint", "plan", "applicant"}:
+        mode = getattr(args, "mode", "cash")
+        decision, verified, kind = load_context(args.dataset, args.campaign, ledger=args.ledger, mode=mode)
+        if args.command == "joint":
+            groups = read_record(args.groups, Groups) if args.groups else None
+            result = joint_report(decision, args.top_k, pairs=args.pairs, groups=groups)
+        elif args.command == "plan":
+            result = research_plan(decision, verified, read_record(args.catalog, Catalog),
+                                   top_k=args.top_k, fit_budget=args.fit_budget,
+                                   eligibility_budget=args.eligibility_budget)
+        else:
+            if not args.ledger:
+                raise ValueError("applicant scenarios require --ledger")
+            result = applicant_report(decision, verified, read_record(args.scenario, ApplicantScenario), args.top_k)
+        if args.command != "joint":
+            result["mode"] = mode
+        return {"dataset_kind": kind, "campaign": args.campaign, **result}
     if args.command == "review":
         return append_review(load_snapshot(args.dataset), claim_id=args.claim_id, action=args.action,
                              review_id=args.review_id, reviewer=args.reviewer, reviewed_on=args.date,
