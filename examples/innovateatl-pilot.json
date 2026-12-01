@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "kind": "real",
+  "organizations": [
+    {
+      "id": "innovate",
+      "name": "Innovate",
+      "website": "https://innovateatl.org/"
+    },
+    {
+      "id": "delta",
+      "name": "Delta Air Lines",
+      "website": "https://www.delta.com"
+    },
+    {
+      "id": "georgia-power",
+      "name": "Georgia Power",
+      "website": "https://www.georgiapower.com"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "innovateatl",
+      "name": "InnovateATL pilot",
+      "description": "Exploratory sponsor research for Atlanta-area high-school entrepreneurship programming.",
+      "geography": "Metro Atlanta, Georgia",
+      "prospect_ids": [
+        "delta",
+        "georgia-power"
+      ],
+      "criteria": {
+        "mission_alignment": {
+          "weight": 0.35,
+          "rubric": "0: documented incompatibility with this objective. 0.5: partial or adjacent program fit. 1: direct fit to high-school entrepreneurship.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "geographic_relevance": {
+          "weight": 0.25,
+          "rubric": "0: geography explicitly excluded. 0.5: broader regional overlap. 1: demonstrated activity in the target Atlanta-area community.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "sponsorship_history": {
+          "weight": 0.2,
+          "rubric": "0: verified absence within an explicitly defined, comprehensive scope. 0.5: comparable but less relevant sponsorship. 1: documented recent sponsorship of closely comparable work.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "sponsorship_capacity": {
+          "weight": 0.12,
+          "rubric": "0: a documented ceiling below the campaign's workable contribution. 0.5: credible capacity proxy with limited comparability. 1: documented comparable contribution scale. This criterion does not represent approved funds.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "outreach_accessibility": {
+          "weight": 0.08,
+          "rubric": "0: documented absence of an eligible organizational route. 0.5: public but indirect route. 1: clear, public organizational sponsorship process open to this applicant.",
+          "unknown": {
+            "low": 0,
+            "center": 0.35,
+            "high": 1
+          }
+        }
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "youth-entrepreneurship",
+      "name": "Youth entrepreneurship",
+      "kind": "theme"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "innovate-host",
+      "source_url": "https://innovateatl.org/",
+      "observed_on": "2026-11-30",
+      "statement": "Innovate's site presents InnovateATL as its high-school entrepreneurship program.",
+      "claim": {
+        "kind": "relationship",
+        "source": "innovateatl",
+        "target": "innovate",
+        "relation": "hosted_by"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "innovate-theme",
+      "source_url": "https://innovateatl.org/",
+      "observed_on": "2026-11-30",
+      "statement": "InnovateATL teaches high school students how to develop and pitch venture ideas.",
+      "claim": {
+        "kind": "relationship",
+        "source": "innovateatl",
+        "target": "youth-entrepreneurship",
+        "relation": "targets"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "delta-theme",
+      "source_url": "https://esghub.delta.com/content/dam/esg/2023/pdf/Delta-2023-ESG-Report.pdf#page=52",
+      "observed_on": "2026-11-30",
+      "statement": "Delta's 2023 ESG report describes support for youth entrepreneurship through Junior Achievement.",
+      "claim": {
+        "kind": "relationship",
+        "source": "delta",
+        "target": "youth-entrepreneurship",
+        "relation": "interested_in"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "delta-mission-alignment",
+      "source_url": "https://esghub.delta.com/content/dam/esg/2023/pdf/Delta-2023-ESG-Report.pdf#page=52",
+      "observed_on": "2026-11-30",
+      "statement": "Delta reports supporting entrepreneurship, work readiness and financial literacy through Junior Achievement.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "delta",
+        "campaign": "innovateatl",
+        "criterion": "mission_alignment",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "delta-geographic-relevance",
+      "source_url": "https://news.delta.com/delta-air-lines-and-delta-air-lines-foundation-invest-more-165-million-charitable-giving-clayton",
+      "observed_on": "2026-11-30",
+      "statement": "Delta and its foundation announced a multi-year commitment in Clayton County, Georgia.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "delta",
+        "campaign": "innovateatl",
+        "criterion": "geographic_relevance",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "delta-sponsorship-history",
+      "source_url": "https://jausa.ja.org/sponsor/delta-air-lines",
+      "observed_on": "2026-11-30",
+      "statement": "Junior Achievement USA identifies Delta as a presenting sponsor of the 2026 Future Bound event.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "delta",
+        "campaign": "innovateatl",
+        "criterion": "sponsorship_history",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "georgia-power-mission-alignment",
+      "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants/workforce-development-grant.html",
+      "observed_on": "2026-11-30",
+      "statement": "The Georgia Power Foundation funds career academies and districts with career and technical education programs.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "georgia-power",
+        "campaign": "innovateatl",
+        "criterion": "mission_alignment",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "indirect"
+    },
+    {
+      "id": "georgia-power-geographic-relevance",
+      "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants.html",
+      "observed_on": "2026-11-30",
+      "statement": "Georgia Power directs support to communities it serves and routes inquiries by geographic region.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "georgia-power",
+        "campaign": "innovateatl",
+        "criterion": "geographic_relevance",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "georgia-power-outreach-accessibility",
+      "source_url": "https://www.georgiapower.com/our-impact/community/giving-back/about-grants.html",
+      "observed_on": "2026-11-30",
+      "statement": "Georgia Power publishes a regional sponsorship inquiry process and limits the organizations it supports.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "georgia-power",
+        "campaign": "innovateatl",
+        "criterion": "outreach_accessibility",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "innovate-host",
+      "source": "innovateatl",
+      "target": "innovate",
+      "relation": "hosted_by",
+      "evidence_ids": [
+        "innovate-host"
+      ]
+    },
+    {
+      "id": "innovate-theme",
+      "source": "innovateatl",
+      "target": "youth-entrepreneurship",
+      "relation": "targets",
+      "evidence_ids": [
+        "innovate-theme"
+      ]
+    },
+    {
+      "id": "delta-theme",
+      "source": "delta",
+      "target": "youth-entrepreneurship",
+      "relation": "interested_in",
+      "evidence_ids": [
+        "delta-theme"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "organization": "delta",
+      "campaign": "innovateatl",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.6,
+        "center": 0.8,
+        "high": 0.92
+      },
+      "rationale": "A directly related youth-enterprise program supports a strong theme match. Partner-specific focus leaves uncertainty.",
+      "evidence_ids": [
+        "delta-mission-alignment"
+      ]
+    },
+    {
+      "organization": "delta",
+      "campaign": "innovateatl",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.7,
+        "center": 0.85,
+        "high": 0.95
+      },
+      "rationale": "Prior commitments in Clayton County establish metro-area activity. County concentration limits the evidence of fit elsewhere.",
+      "evidence_ids": [
+        "delta-geographic-relevance"
+      ]
+    },
+    {
+      "organization": "delta",
+      "campaign": "innovateatl",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.65,
+        "center": 0.82,
+        "high": 0.95
+      },
+      "rationale": "A high-school skills event is a comparable documented sponsorship. It differs from a local startup competition.",
+      "evidence_ids": [
+        "delta-sponsorship-history"
+      ]
+    },
+    {
+      "organization": "georgia-power",
+      "campaign": "innovateatl",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.4,
+        "center": 0.6,
+        "high": 0.76
+      },
+      "rationale": "Career education is adjacent to the event mission. The cited grant focuses on workforce training.",
+      "evidence_ids": [
+        "georgia-power-mission-alignment"
+      ]
+    },
+    {
+      "organization": "georgia-power",
+      "campaign": "innovateatl",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.5,
+        "center": 0.7,
+        "high": 0.9
+      },
+      "rationale": "Georgia and regional service coverage support geographic relevance. The statewide guidelines leave local fit uncertain.",
+      "evidence_ids": [
+        "georgia-power-geographic-relevance"
+      ]
+    },
+    {
+      "organization": "georgia-power",
+      "campaign": "innovateatl",
+      "criterion": "outreach_accessibility",
+      "status": "assessed",
+      "utility": {
+        "low": 0.35,
+        "center": 0.55,
+        "high": 0.75
+      },
+      "rationale": "The organization publishes a sponsorship route. Applicant eligibility and local review still need confirmation.",
+      "evidence_ids": [
+        "georgia-power-outreach-accessibility"
+      ]
+    }
+  ],
+  "outcomes": []
+}

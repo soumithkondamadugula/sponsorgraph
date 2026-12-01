@@ -1,0 +1,669 @@
+{
+  "dataset_kind": "synthetic",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.5"
+  },
+  "nominal": [
+    {
+      "organization": "river",
+      "rank": 1,
+      "priority_score": 0.7384999999999999,
+      "assessed_weight_share": 0.9199999999999999
+    },
+    {
+      "organization": "north",
+      "rank": 2,
+      "priority_score": 0.7144999999999999,
+      "assessed_weight_share": 1.0
+    },
+    {
+      "organization": "forge",
+      "rank": 3,
+      "priority_score": 0.7029999999999998,
+      "assessed_weight_share": 0.88
+    },
+    {
+      "organization": "skyline",
+      "rank": 4,
+      "priority_score": 0.6919999999999998,
+      "assessed_weight_share": 1.0
+    },
+    {
+      "organization": "trail",
+      "rank": 5,
+      "priority_score": 0.5585,
+      "assessed_weight_share": 1.0
+    },
+    {
+      "organization": "unmapped",
+      "rank": 6,
+      "priority_score": 0.4879999999999999,
+      "assessed_weight_share": 0.0
+    }
+  ],
+  "baselines": {
+    "equal_weight": {
+      "leaders": [
+        "forge"
+      ],
+      "ranks": {
+        "forge": 1,
+        "north": 4,
+        "river": 2,
+        "skyline": 3,
+        "trail": 5,
+        "unmapped": 6
+      },
+      "mean_absolute_rank_shift_from_policy": 1.0
+    },
+    "mission_only": {
+      "leaders": [
+        "skyline"
+      ],
+      "ranks": {
+        "forge": 3,
+        "north": 2,
+        "river": 4,
+        "skyline": 1,
+        "trail": 5,
+        "unmapped": 6
+      },
+      "mean_absolute_rank_shift_from_policy": 1.0
+    }
+  },
+  "top_2_research_priorities": [
+    {
+      "organization": "river",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.5,
+        "center": 0.75,
+        "high": 1.0
+      },
+      "nominal_rank": 1,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 1
+      },
+      "changed_top_k_members": {
+        "low": [
+          "forge",
+          "river"
+        ],
+        "high": []
+      },
+      "max_rank_movement": 3
+    },
+    {
+      "organization": "forge",
+      "criterion": "sponsorship_capacity",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 3,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 1
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": [
+          "forge",
+          "north"
+        ]
+      },
+      "max_rank_movement": 2
+    },
+    {
+      "organization": "north",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.82,
+        "center": 0.9,
+        "high": 0.98
+      },
+      "nominal_rank": 2,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 1
+      },
+      "changed_top_k_members": {
+        "low": [
+          "forge",
+          "north"
+        ],
+        "high": []
+      },
+      "max_rank_movement": 2
+    },
+    {
+      "organization": "forge",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.77,
+        "center": 0.85,
+        "high": 0.93
+      },
+      "nominal_rank": 3,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 2
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": [
+          "forge",
+          "north"
+        ]
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "forge",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.67,
+        "center": 0.75,
+        "high": 0.83
+      },
+      "nominal_rank": 3,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 2
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": [
+          "forge",
+          "north"
+        ]
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "forge",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.44,
+        "center": 0.52,
+        "high": 0.6
+      },
+      "nominal_rank": 3,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 2
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": [
+          "forge",
+          "north"
+        ]
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "north",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.67,
+        "center": 0.75,
+        "high": 0.83
+      },
+      "nominal_rank": 2,
+      "endpoint_ranks": {
+        "low": 3,
+        "high": 2
+      },
+      "changed_top_k_members": {
+        "low": [
+          "forge",
+          "north"
+        ],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "north",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.47,
+        "center": 0.55,
+        "high": 0.63
+      },
+      "nominal_rank": 2,
+      "endpoint_ranks": {
+        "low": 3,
+        "high": 2
+      },
+      "changed_top_k_members": {
+        "low": [
+          "forge",
+          "north"
+        ],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "river",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.62,
+        "center": 0.7,
+        "high": 0.78
+      },
+      "nominal_rank": 1,
+      "endpoint_ranks": {
+        "low": 2,
+        "high": 1
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "river",
+      "criterion": "outreach_accessibility",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.35,
+        "high": 1.0
+      },
+      "nominal_rank": 1,
+      "endpoint_ranks": {
+        "low": 2,
+        "high": 1
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "skyline",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.22,
+        "center": 0.3,
+        "high": 0.38
+      },
+      "nominal_rank": 4,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 3
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "skyline",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.57,
+        "center": 0.65,
+        "high": 0.73
+      },
+      "nominal_rank": 4,
+      "endpoint_ranks": {
+        "low": 4,
+        "high": 3
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "unmapped",
+      "criterion": "geographic_relevance",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 6,
+      "endpoint_ranks": {
+        "low": 6,
+        "high": 5
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "unmapped",
+      "criterion": "mission_alignment",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 6,
+      "endpoint_ranks": {
+        "low": 6,
+        "high": 5
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": []
+      },
+      "max_rank_movement": 1
+    },
+    {
+      "organization": "unmapped",
+      "criterion": "sponsorship_history",
+      "status": "unknown",
+      "utility": {
+        "low": 0.0,
+        "center": 0.5,
+        "high": 1.0
+      },
+      "nominal_rank": 6,
+      "endpoint_ranks": {
+        "low": 6,
+        "high": 5
+      },
+      "changed_top_k_members": {
+        "low": [],
+        "high": []
+      },
+      "max_rank_movement": 1
+    }
+  ],
+  "utility_and_weight_scenarios": [
+    {
+      "utility_scenario": "low",
+      "concentration": 12,
+      "draws": 5000,
+      "seed": 23,
+      "nominal_leaders": [
+        "north"
+      ],
+      "nominal_leaders_top_rank_share": 0.2962,
+      "sampling_error": {
+        "standard_error": 0.006457666164370692,
+        "lower": 0.2769935441736016,
+        "upper": 0.3154064558263984
+      },
+      "expected_ranks": {
+        "forge": 3.3976,
+        "north": 1.828,
+        "river": 2.5536000000000003,
+        "skyline": 2.493,
+        "trail": 4.7278,
+        "unmapped": 6.0
+      }
+    },
+    {
+      "utility_scenario": "low",
+      "concentration": 60,
+      "draws": 5000,
+      "seed": 23,
+      "nominal_leaders": [
+        "north"
+      ],
+      "nominal_leaders_top_rank_share": 0.6254,
+      "sampling_error": {
+        "standard_error": 0.0068457534916306784,
+        "lower": 0.6061935441736015,
+        "upper": 0.6446064558263984
+      },
+      "expected_ranks": {
+        "forge": 3.5946000000000002,
+        "north": 1.3855999999999997,
+        "river": 2.6555999999999997,
+        "skyline": 2.3764,
+        "trail": 4.9878,
+        "unmapped": 6.0
+      }
+    },
+    {
+      "utility_scenario": "center",
+      "concentration": 12,
+      "draws": 5000,
+      "seed": 23,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.5334,
+      "sampling_error": {
+        "standard_error": 0.007055979405374835,
+        "lower": 0.5141935441736015,
+        "upper": 0.5526064558263984
+      },
+      "expected_ranks": {
+        "forge": 2.9466,
+        "north": 2.4364,
+        "river": 1.899,
+        "skyline": 2.863,
+        "trail": 4.930599999999999,
+        "unmapped": 5.9244
+      }
+    },
+    {
+      "utility_scenario": "center",
+      "concentration": 60,
+      "draws": 5000,
+      "seed": 23,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.7568,
+      "sampling_error": {
+        "standard_error": 0.006067793307548027,
+        "lower": 0.7375935441736016,
+        "upper": 0.7760064558263985
+      },
+      "expected_ranks": {
+        "forge": 3.1292,
+        "north": 2.3125999999999998,
+        "river": 1.4080000000000001,
+        "skyline": 3.1548000000000003,
+        "trail": 4.9998,
+        "unmapped": 5.9956000000000005
+      }
+    },
+    {
+      "utility_scenario": "high",
+      "concentration": 12,
+      "draws": 5000,
+      "seed": 23,
+      "nominal_leaders": [
+        "unmapped"
+      ],
+      "nominal_leaders_top_rank_share": 1.0,
+      "sampling_error": {
+        "standard_error": 0.0,
+        "lower": 0.9807935441736015,
+        "upper": 1.0
+      },
+      "expected_ranks": {
+        "forge": 3.2666,
+        "north": 3.9718,
+        "river": 2.2696,
+        "skyline": 4.6446,
+        "trail": 5.8474,
+        "unmapped": 1.0
+      }
+    },
+    {
+      "utility_scenario": "high",
+      "concentration": 60,
+      "draws": 5000,
+      "seed": 23,
+      "nominal_leaders": [
+        "unmapped"
+      ],
+      "nominal_leaders_top_rank_share": 1.0,
+      "sampling_error": {
+        "standard_error": 0.0,
+        "lower": 0.9807935441736015,
+        "upper": 1.0
+      },
+      "expected_ranks": {
+        "forge": 3.0525999999999995,
+        "north": 4.0272,
+        "river": 2.0122,
+        "skyline": 4.916,
+        "trail": 5.992,
+        "unmapped": 1.0
+      }
+    }
+  ],
+  "monte_carlo_convergence_center_concentration_30": [
+    {
+      "draws": 500,
+      "seed": 7,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.626,
+      "sampling_error": {
+        "standard_error": 0.021660710347204473,
+        "lower": 0.5652638538091694,
+        "upper": 0.6867361461908306
+      },
+      "expected_ranks": {
+        "forge": 3.0140000000000002,
+        "north": 2.322,
+        "river": 1.656,
+        "skyline": 3.044,
+        "trail": 4.981999999999999,
+        "unmapped": 5.982
+      }
+    },
+    {
+      "draws": 500,
+      "seed": 23,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.676,
+      "sampling_error": {
+        "standard_error": 0.02095055731247756,
+        "lower": 0.6152638538091695,
+        "upper": 0.7367361461908306
+      },
+      "expected_ranks": {
+        "forge": 3.034,
+        "north": 2.402,
+        "river": 1.566,
+        "skyline": 3.028,
+        "trail": 4.983999999999999,
+        "unmapped": 5.986
+      }
+    },
+    {
+      "draws": 500,
+      "seed": 101,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.64,
+      "sampling_error": {
+        "standard_error": 0.02148775108972057,
+        "lower": 0.5792638538091694,
+        "upper": 0.7007361461908306
+      },
+      "expected_ranks": {
+        "forge": 3.028,
+        "north": 2.386,
+        "river": 1.6840000000000002,
+        "skyline": 2.934,
+        "trail": 4.9879999999999995,
+        "unmapped": 5.9799999999999995
+      }
+    },
+    {
+      "draws": 10000,
+      "seed": 7,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.6436,
+      "sampling_error": {
+        "standard_error": 0.0047895926778591495,
+        "lower": 0.6300189848425938,
+        "upper": 0.6571810151574061
+      },
+      "expected_ranks": {
+        "forge": 3.0386,
+        "north": 2.355,
+        "river": 1.6523999999999999,
+        "skyline": 2.9834,
+        "trail": 4.987299999999999,
+        "unmapped": 5.9833
+      }
+    },
+    {
+      "draws": 10000,
+      "seed": 23,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.6485,
+      "sampling_error": {
+        "standard_error": 0.004774626132533368,
+        "lower": 0.6349189848425938,
+        "upper": 0.6620810151574061
+      },
+      "expected_ranks": {
+        "forge": 3.0095,
+        "north": 2.3735,
+        "river": 1.6427,
+        "skyline": 3.0067000000000004,
+        "trail": 4.9860999999999995,
+        "unmapped": 5.9815000000000005
+      }
+    },
+    {
+      "draws": 10000,
+      "seed": 101,
+      "nominal_leaders": [
+        "river"
+      ],
+      "nominal_leaders_top_rank_share": 0.6452,
+      "sampling_error": {
+        "standard_error": 0.004784765971135877,
+        "lower": 0.6316189848425938,
+        "upper": 0.6587810151574062
+      },
+      "expected_ranks": {
+        "forge": 3.0263,
+        "north": 2.3625000000000003,
+        "river": 1.6404,
+        "skyline": 3.0009,
+        "trail": 4.9864,
+        "unmapped": 5.9835
+      }
+    }
+  ]
+}

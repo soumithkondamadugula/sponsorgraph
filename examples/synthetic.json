@@ -1,0 +1,984 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic",
+  "organizations": [
+    {
+      "id": "north",
+      "name": "North Workshop Cooperative",
+      "website": "https://north.example.org"
+    },
+    {
+      "id": "river",
+      "name": "River Market Group",
+      "website": "https://river.example.org"
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline Idea Lab",
+      "website": "https://skyline.example.org"
+    },
+    {
+      "id": "forge",
+      "name": "Forge Supply Guild",
+      "website": "https://forge.example.org"
+    },
+    {
+      "id": "unmapped",
+      "name": "Unmapped Paper Studio",
+      "website": "https://unmapped.example.org"
+    },
+    {
+      "id": "trail",
+      "name": "Trail Civic Trust",
+      "website": "https://trail.example.org"
+    },
+    {
+      "id": "river-copy",
+      "name": " river MARKET group ",
+      "website": "https://www.river.example.org/about"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "demo",
+      "name": "SYNTHETIC: Student Venture Day",
+      "description": "Fictional campaign and evidence for reproducible testing.",
+      "geography": "Fictional city",
+      "prospect_ids": [
+        "north",
+        "river",
+        "skyline",
+        "forge",
+        "unmapped",
+        "trail",
+        "river-copy"
+      ],
+      "criteria": {
+        "mission_alignment": {
+          "weight": 0.35,
+          "rubric": "0: documented incompatibility with this objective. 0.5: partial or adjacent program fit. 1: direct fit to high-school entrepreneurship.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "geographic_relevance": {
+          "weight": 0.25,
+          "rubric": "0: geography explicitly excluded. 0.5: broader regional overlap. 1: demonstrated activity in the target Atlanta-area community.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "sponsorship_history": {
+          "weight": 0.2,
+          "rubric": "0: verified absence within an explicitly defined, comprehensive scope. 0.5: comparable but less relevant sponsorship. 1: documented recent sponsorship of closely comparable work.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "sponsorship_capacity": {
+          "weight": 0.12,
+          "rubric": "0: a documented ceiling below the campaign's workable contribution. 0.5: credible capacity proxy with limited comparability. 1: documented comparable contribution scale. This criterion does not represent approved funds.",
+          "unknown": {
+            "low": 0,
+            "center": 0.5,
+            "high": 1
+          }
+        },
+        "outreach_accessibility": {
+          "weight": 0.08,
+          "rubric": "0: documented absence of an eligible organizational route. 0.5: public but indirect route. 1: clear, public organizational sponsorship process open to this applicant.",
+          "unknown": {
+            "low": 0,
+            "center": 0.35,
+            "high": 1
+          }
+        }
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "youth-ventures",
+      "name": "Youth entrepreneurship",
+      "kind": "theme"
+    },
+    {
+      "id": "education-services",
+      "name": "Education services",
+      "kind": "industry"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "event-theme",
+      "source_url": "https://event.example.org/about",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic event brief targets student venture creation.",
+      "claim": {
+        "kind": "relationship",
+        "source": "demo",
+        "target": "youth-ventures",
+        "relation": "targets"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-theme",
+      "source_url": "https://north.example.org/mission",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic mission explicitly supports youth entrepreneurship.",
+      "claim": {
+        "kind": "relationship",
+        "source": "north",
+        "target": "youth-ventures",
+        "relation": "interested_in"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "skyline-industry",
+      "source_url": "https://skyline.example.org/about",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic company profile describes education services.",
+      "claim": {
+        "kind": "relationship",
+        "source": "skyline",
+        "target": "education-services",
+        "relation": "operates_in"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "sector-theme",
+      "source_url": "https://event.example.org/sector-review",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic review documents relevant entrepreneurship curricula in this sector.",
+      "claim": {
+        "kind": "relationship",
+        "source": "education-services",
+        "target": "youth-ventures",
+        "relation": "industry_relevant_to"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-forge",
+      "source_url": "https://north.example.org/program",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic program names Forge as its delivery partner.",
+      "claim": {
+        "kind": "relationship",
+        "source": "north",
+        "target": "forge",
+        "relation": "partnered_with"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-event",
+      "source_url": "https://event.example.org/agenda",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic agenda lists a North workshop.",
+      "claim": {
+        "kind": "relationship",
+        "source": "north",
+        "target": "demo",
+        "relation": "participated_in"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "trail-event",
+      "source_url": "https://event.example.org/supporters",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic acknowledgement names Trail as an in-kind sponsor for the last edition.",
+      "claim": {
+        "kind": "relationship",
+        "source": "trail",
+        "target": "demo",
+        "relation": "sponsored"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-mission-alignment",
+      "source_url": "https://north.example.org/evidence/mission_alignment",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Program documentation describes focus on student venture education.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "north",
+        "campaign": "demo",
+        "criterion": "mission_alignment",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-geographic-relevance",
+      "source_url": "https://north.example.org/evidence/geographic_relevance",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Service-area map identifies the communities reached by its programming.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "north",
+        "campaign": "demo",
+        "criterion": "geographic_relevance",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-sponsorship-history",
+      "source_url": "https://north.example.org/evidence/sponsorship_history",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Community report describes a comparable event sponsorship.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "north",
+        "campaign": "demo",
+        "criterion": "sponsorship_history",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-sponsorship-capacity",
+      "source_url": "https://north.example.org/evidence/sponsorship_capacity",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Annual report discloses contribution amounts for similar programs.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "north",
+        "campaign": "demo",
+        "criterion": "sponsorship_capacity",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "north-outreach-accessibility",
+      "source_url": "https://north.example.org/evidence/outreach_accessibility",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Organization publishes an inquiry channel and entry conditions.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "north",
+        "campaign": "demo",
+        "criterion": "outreach_accessibility",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "river-copy-mission-alignment",
+      "source_url": "https://river-copy.example.org/evidence/mission_alignment",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Program documentation describes focus on student venture education.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "river-copy",
+        "campaign": "demo",
+        "criterion": "mission_alignment",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "river-copy-geographic-relevance",
+      "source_url": "https://river-copy.example.org/evidence/geographic_relevance",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Service-area map identifies the communities reached by its programming.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "river-copy",
+        "campaign": "demo",
+        "criterion": "geographic_relevance",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "river-copy-sponsorship-history",
+      "source_url": "https://river-copy.example.org/evidence/sponsorship_history",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Community report describes a comparable event sponsorship.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "river-copy",
+        "campaign": "demo",
+        "criterion": "sponsorship_history",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "river-copy-sponsorship-capacity",
+      "source_url": "https://river-copy.example.org/evidence/sponsorship_capacity",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Annual report discloses contribution amounts for similar programs.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "river-copy",
+        "campaign": "demo",
+        "criterion": "sponsorship_capacity",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "skyline-mission-alignment",
+      "source_url": "https://skyline.example.org/evidence/mission_alignment",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Program documentation describes focus on student venture education.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "skyline",
+        "campaign": "demo",
+        "criterion": "mission_alignment",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "skyline-geographic-relevance",
+      "source_url": "https://skyline.example.org/evidence/geographic_relevance",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Service-area map identifies the communities reached by its programming.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "skyline",
+        "campaign": "demo",
+        "criterion": "geographic_relevance",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "skyline-sponsorship-history",
+      "source_url": "https://skyline.example.org/evidence/sponsorship_history",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Community report describes a comparable event sponsorship.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "skyline",
+        "campaign": "demo",
+        "criterion": "sponsorship_history",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "skyline-sponsorship-capacity",
+      "source_url": "https://skyline.example.org/evidence/sponsorship_capacity",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Annual report discloses contribution amounts for similar programs.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "skyline",
+        "campaign": "demo",
+        "criterion": "sponsorship_capacity",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "skyline-outreach-accessibility",
+      "source_url": "https://skyline.example.org/evidence/outreach_accessibility",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Organization publishes an inquiry channel and entry conditions.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "skyline",
+        "campaign": "demo",
+        "criterion": "outreach_accessibility",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "forge-mission-alignment",
+      "source_url": "https://forge.example.org/evidence/mission_alignment",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Program documentation describes focus on student venture education.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "forge",
+        "campaign": "demo",
+        "criterion": "mission_alignment",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "forge-geographic-relevance",
+      "source_url": "https://forge.example.org/evidence/geographic_relevance",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Service-area map identifies the communities reached by its programming.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "forge",
+        "campaign": "demo",
+        "criterion": "geographic_relevance",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "forge-sponsorship-history",
+      "source_url": "https://forge.example.org/evidence/sponsorship_history",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Community report describes a comparable event sponsorship.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "forge",
+        "campaign": "demo",
+        "criterion": "sponsorship_history",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "forge-outreach-accessibility",
+      "source_url": "https://forge.example.org/evidence/outreach_accessibility",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Organization publishes an inquiry channel and entry conditions.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "forge",
+        "campaign": "demo",
+        "criterion": "outreach_accessibility",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "trail-mission-alignment",
+      "source_url": "https://trail.example.org/evidence/mission_alignment",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Program documentation describes focus on student venture education.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "trail",
+        "campaign": "demo",
+        "criterion": "mission_alignment",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "trail-geographic-relevance",
+      "source_url": "https://trail.example.org/evidence/geographic_relevance",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Service-area map identifies the communities reached by its programming.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "trail",
+        "campaign": "demo",
+        "criterion": "geographic_relevance",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "trail-sponsorship-history",
+      "source_url": "https://trail.example.org/evidence/sponsorship_history",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Community report describes a comparable event sponsorship.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "trail",
+        "campaign": "demo",
+        "criterion": "sponsorship_history",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "trail-sponsorship-capacity",
+      "source_url": "https://trail.example.org/evidence/sponsorship_capacity",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Annual report discloses contribution amounts for similar programs.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "trail",
+        "campaign": "demo",
+        "criterion": "sponsorship_capacity",
+        "polarity": "support"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    },
+    {
+      "id": "trail-outreach-accessibility",
+      "source_url": "https://trail.example.org/evidence/outreach_accessibility",
+      "observed_on": "2026-11-30",
+      "statement": "Synthetic source: Policy lists no inquiry route for this campaign type and forbids unsolicited requests.",
+      "claim": {
+        "kind": "criterion",
+        "organization": "trail",
+        "campaign": "demo",
+        "criterion": "outreach_accessibility",
+        "polarity": "negative"
+      },
+      "source_type": "primary",
+      "directness": "direct"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "event-theme",
+      "source": "demo",
+      "target": "youth-ventures",
+      "relation": "targets",
+      "evidence_ids": [
+        "event-theme"
+      ]
+    },
+    {
+      "id": "north-theme",
+      "source": "north",
+      "target": "youth-ventures",
+      "relation": "interested_in",
+      "evidence_ids": [
+        "north-theme"
+      ]
+    },
+    {
+      "id": "skyline-industry",
+      "source": "skyline",
+      "target": "education-services",
+      "relation": "operates_in",
+      "evidence_ids": [
+        "skyline-industry"
+      ]
+    },
+    {
+      "id": "sector-theme",
+      "source": "education-services",
+      "target": "youth-ventures",
+      "relation": "industry_relevant_to",
+      "evidence_ids": [
+        "sector-theme"
+      ]
+    },
+    {
+      "id": "north-forge",
+      "source": "north",
+      "target": "forge",
+      "relation": "partnered_with",
+      "evidence_ids": [
+        "north-forge"
+      ]
+    },
+    {
+      "id": "north-event",
+      "source": "north",
+      "target": "demo",
+      "relation": "participated_in",
+      "evidence_ids": [
+        "north-event"
+      ]
+    },
+    {
+      "id": "trail-event",
+      "source": "trail",
+      "target": "demo",
+      "relation": "sponsored",
+      "evidence_ids": [
+        "trail-event"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "organization": "north",
+      "campaign": "demo",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.82,
+        "center": 0.9,
+        "high": 0.98
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.90 with a bounded range.",
+      "evidence_ids": [
+        "north-mission-alignment"
+      ]
+    },
+    {
+      "organization": "north",
+      "campaign": "demo",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.67,
+        "center": 0.75,
+        "high": 0.83
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.75 with a bounded range.",
+      "evidence_ids": [
+        "north-geographic-relevance"
+      ]
+    },
+    {
+      "organization": "north",
+      "campaign": "demo",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.47,
+        "center": 0.55,
+        "high": 0.63
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.55 with a bounded range.",
+      "evidence_ids": [
+        "north-sponsorship-history"
+      ]
+    },
+    {
+      "organization": "north",
+      "campaign": "demo",
+      "criterion": "sponsorship_capacity",
+      "status": "assessed",
+      "utility": {
+        "low": 0.37,
+        "center": 0.45,
+        "high": 0.53
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.45 with a bounded range.",
+      "evidence_ids": [
+        "north-sponsorship-capacity"
+      ]
+    },
+    {
+      "organization": "north",
+      "campaign": "demo",
+      "criterion": "outreach_accessibility",
+      "status": "assessed",
+      "utility": {
+        "low": 0.52,
+        "center": 0.6,
+        "high": 0.68
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.60 with a bounded range.",
+      "evidence_ids": [
+        "north-outreach-accessibility"
+      ]
+    },
+    {
+      "organization": "river-copy",
+      "campaign": "demo",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.62,
+        "center": 0.7,
+        "high": 0.78
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.70 with a bounded range.",
+      "evidence_ids": [
+        "river-copy-mission-alignment"
+      ]
+    },
+    {
+      "organization": "river-copy",
+      "campaign": "demo",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.87,
+        "center": 0.95,
+        "high": 1
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.95 with a bounded range.",
+      "evidence_ids": [
+        "river-copy-geographic-relevance"
+      ]
+    },
+    {
+      "organization": "river-copy",
+      "campaign": "demo",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.5,
+        "center": 0.75,
+        "high": 1
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.75 with a bounded range.",
+      "evidence_ids": [
+        "river-copy-sponsorship-history"
+      ]
+    },
+    {
+      "organization": "river-copy",
+      "campaign": "demo",
+      "criterion": "sponsorship_capacity",
+      "status": "assessed",
+      "utility": {
+        "low": 0.57,
+        "center": 0.65,
+        "high": 0.73
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.65 with a bounded range.",
+      "evidence_ids": [
+        "river-copy-sponsorship-capacity"
+      ]
+    },
+    {
+      "organization": "skyline",
+      "campaign": "demo",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.9,
+        "center": 0.98,
+        "high": 1
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.98 with a bounded range.",
+      "evidence_ids": [
+        "skyline-mission-alignment"
+      ]
+    },
+    {
+      "organization": "skyline",
+      "campaign": "demo",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.22,
+        "center": 0.3,
+        "high": 0.38
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.30 with a bounded range.",
+      "evidence_ids": [
+        "skyline-geographic-relevance"
+      ]
+    },
+    {
+      "organization": "skyline",
+      "campaign": "demo",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.57,
+        "center": 0.65,
+        "high": 0.73
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.65 with a bounded range.",
+      "evidence_ids": [
+        "skyline-sponsorship-history"
+      ]
+    },
+    {
+      "organization": "skyline",
+      "campaign": "demo",
+      "criterion": "sponsorship_capacity",
+      "status": "assessed",
+      "utility": {
+        "low": 0.62,
+        "center": 0.7,
+        "high": 0.78
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.70 with a bounded range.",
+      "evidence_ids": [
+        "skyline-sponsorship-capacity"
+      ]
+    },
+    {
+      "organization": "skyline",
+      "campaign": "demo",
+      "criterion": "outreach_accessibility",
+      "status": "assessed",
+      "utility": {
+        "low": 0.67,
+        "center": 0.75,
+        "high": 0.83
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.75 with a bounded range.",
+      "evidence_ids": [
+        "skyline-outreach-accessibility"
+      ]
+    },
+    {
+      "organization": "forge",
+      "campaign": "demo",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.67,
+        "center": 0.75,
+        "high": 0.83
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.75 with a bounded range.",
+      "evidence_ids": [
+        "forge-mission-alignment"
+      ]
+    },
+    {
+      "organization": "forge",
+      "campaign": "demo",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.77,
+        "center": 0.85,
+        "high": 0.93
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.85 with a bounded range.",
+      "evidence_ids": [
+        "forge-geographic-relevance"
+      ]
+    },
+    {
+      "organization": "forge",
+      "campaign": "demo",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.44,
+        "center": 0.52,
+        "high": 0.6
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.52 with a bounded range.",
+      "evidence_ids": [
+        "forge-sponsorship-history"
+      ]
+    },
+    {
+      "organization": "forge",
+      "campaign": "demo",
+      "criterion": "outreach_accessibility",
+      "status": "assessed",
+      "utility": {
+        "low": 0.72,
+        "center": 0.8,
+        "high": 0.88
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.80 with a bounded range.",
+      "evidence_ids": [
+        "forge-outreach-accessibility"
+      ]
+    },
+    {
+      "organization": "trail",
+      "campaign": "demo",
+      "criterion": "mission_alignment",
+      "status": "assessed",
+      "utility": {
+        "low": 0.45,
+        "center": 0.53,
+        "high": 0.61
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.53 with a bounded range.",
+      "evidence_ids": [
+        "trail-mission-alignment"
+      ]
+    },
+    {
+      "organization": "trail",
+      "campaign": "demo",
+      "criterion": "geographic_relevance",
+      "status": "assessed",
+      "utility": {
+        "low": 0.62,
+        "center": 0.7,
+        "high": 0.78
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.70 with a bounded range.",
+      "evidence_ids": [
+        "trail-geographic-relevance"
+      ]
+    },
+    {
+      "organization": "trail",
+      "campaign": "demo",
+      "criterion": "sponsorship_history",
+      "status": "assessed",
+      "utility": {
+        "low": 0.67,
+        "center": 0.75,
+        "high": 0.83
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.75 with a bounded range.",
+      "evidence_ids": [
+        "trail-sponsorship-history"
+      ]
+    },
+    {
+      "organization": "trail",
+      "campaign": "demo",
+      "criterion": "sponsorship_capacity",
+      "status": "assessed",
+      "utility": {
+        "low": 0.32,
+        "center": 0.4,
+        "high": 0.48
+      },
+      "rationale": "Fictional reviewer used the campaign rubric to assign utility 0.40 with a bounded range.",
+      "evidence_ids": [
+        "trail-sponsorship-capacity"
+      ]
+    },
+    {
+      "organization": "trail",
+      "campaign": "demo",
+      "criterion": "outreach_accessibility",
+      "status": "confirmed_negative",
+      "utility": {
+        "low": 0,
+        "center": 0,
+        "high": 0
+      },
+      "rationale": "Fictional policy explicitly makes this campaign ineligible for all published inquiry routes.",
+      "evidence_ids": [
+        "trail-outreach-accessibility"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "fictional-contact",
+      "organization": "river-copy",
+      "campaign": "demo",
+      "recorded_on": "2026-11-19",
+      "status": "no_response",
+      "note": "Fictional outcome for schema testing only."
+    }
+  ]
+}
